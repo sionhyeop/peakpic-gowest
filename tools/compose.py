@@ -110,5 +110,13 @@ TAIL = '''
 </body>
 </html>
 '''
-open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(HEAD + out + TAIL)
+import hashlib
+def bust(html):
+    # 스타일 · 스크립트 주소에 내용 해시를 붙여 브라우저 캐시 때문에 옛 화면이 보이지 않게
+    def v(m):
+        f = os.path.join(ROOT, m.group(2))
+        h = hashlib.md5(open(f, 'rb').read()).hexdigest()[:8] if os.path.exists(f) else '0'
+        return '%s="%s?v=%s"' % (m.group(1), m.group(2), h)
+    return re.sub(r'(href|src)="(assets/[\w./-]+\.(?:css|js))"', v, html)
+open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(bust(HEAD + out + TAIL))
 print('slides:', len(re.findall(r'<section class="slide', out)))
