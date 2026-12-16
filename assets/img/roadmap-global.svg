@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" font-family="Pretendard, 'Apple SD Gothic Neo', sans-serif">
+  <!-- 30쪽 2027 하반기 '미국 · 동남아 확대': 지구 위로 한국에서 미국 · 동남아로 넘어가는 비행 경로(직접 그림, 2026-11-26) -->
+  <defs>
+    <radialGradient id="g" cx=".42" cy=".3" r=".75"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#c9c9c9"/></radialGradient>
+    <clipPath id="c"><circle cx="470" cy="330" r="300"/></clipPath>
+    <marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker>
+  </defs>
+  <rect width="680" height="200" fill="#eeeeee"/>
+  <circle cx="470" cy="330" r="300" fill="url(#g)" stroke="#8a8a8a" stroke-width="2"/>
+  <g clip-path="url(#c)" fill="none" stroke="#9a9a9a" stroke-width="1.3">
+    <ellipse cx="470" cy="330" rx="60" ry="300"/><ellipse cx="470" cy="330" rx="140" ry="300"/><ellipse cx="470" cy="330" rx="215" ry="300"/><ellipse cx="470" cy="330" rx="270" ry="300"/>
+    <line x1="470" y1="30" x2="470" y2="630"/>
+    <ellipse cx="470" cy="150" rx="240" ry="34"/><ellipse cx="470" cy="230" rx="285" ry="44"/><ellipse cx="470" cy="320" rx="300" ry="50"/>
+    <ellipse cx="470" cy="85" rx="160" ry="22"/>
+  </g>
+  <!-- 비행 경로 -->
+  <g fill="none" stroke="#333" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round">
+    <path d="M392 132 Q 480 0 596 92" marker-end="url(#a)"/>
+    <path d="M392 132 Q 330 128 318 174" marker-end="url(#a)"/>
+  </g>
+  <!-- 핀과 이름 -->
+  <g fill="#222">
+    <circle cx="392" cy="132" r="7"/><circle cx="392" cy="132" r="13" fill="none" stroke="#222" stroke-width="2"/>
+    <circle cx="600" cy="96" r="6"/><circle cx="316" cy="179" r="6"/>
+  </g>
+  <g font-size="19" font-weight="800" fill="#222">
+    <text x="404" y="160">한국</text>
+    <text x="586" y="74">미국</text>
+    <text x="328" y="194">동남아</text>
+  </g>
+  <!-- 비행기 -->
+  <path d="M0 -7 L4 -1 L13 1 L13 4 L4 3 L1 11 L-2 11 L-1 3 L-8 2 L-10 5 L-12 5 L-11 1 L-12 -3 L-10 -3 L-8 0 L-1 -1 Z" transform="translate(520 46) rotate(22)" fill="#222"/>
+</svg>
