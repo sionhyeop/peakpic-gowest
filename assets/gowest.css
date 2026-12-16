@@ -640,3 +640,32 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .gw-easy.v2 .gw-box .inset img { position: absolute; inset: 0; }
 .gw-market.v2 { grid-template-columns: 760px minmax(0, 1fr); }
 .gw-market .collage { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr) 300px; }
+
+/* 14쪽: 2인 캐릭터 카드 */
+.gw-team.v3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; top: 262px; }
+.gw-team.v3 .mem { position: relative; border-radius: 30px; padding: 34px 36px; display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 34px; align-items: center; overflow: hidden; }
+.gw-team.v3 .mem.a { background: linear-gradient(150deg, #fff4ee, #ffe6da); }
+.gw-team.v3 .mem.b { background: linear-gradient(150deg, #f3f5fb, #e4e9f5); }
+.gw-team.v3 .mem::before { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,.55); }
+.gw-team.v3 .char { margin: 0; width: 300px; height: 300px; position: relative; z-index: 1; filter: drop-shadow(0 14px 24px rgba(0,0,0,.12)); }
+.gw-team.v3 .char img { width: 100%; height: 100%; display: block; }
+.gw-team.v3 .info { position: relative; z-index: 1; }
+.gw-team.v3 .role { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 800; color: var(--accent); }
+.gw-team.v3 .mem.b .role { color: #2b3a67; }
+.gw-team.v3 .role .gi { width: 44px; height: 44px; }
+.gw-team.v3 .mem.b .role .gi { background: #2b3a67; }
+.gw-team.v3 h3 { font-size: 56px; font-weight: 900; letter-spacing: -.02em; margin-top: 10px; }
+.gw-team.v3 h3 small { font-size: 22px; color: var(--gray); font-weight: 600; margin-left: 12px; }
+.gw-team.v3 .sec { margin-top: 18px; background: rgba(255,255,255,.8); border-radius: 18px; padding: 16px 22px; }
+.gw-team.v3 .sec .lb { font-size: 17px; font-weight: 800; color: var(--gray); letter-spacing: .06em; }
+.gw-team.v3 .sec.go .lb { color: var(--accent); }
+.gw-team.v3 .mem.b .sec.go .lb { color: #2b3a67; }
+.gw-team.v3 .sec ul { margin-top: 6px; display: grid; gap: 4px; }
+.gw-team.v3 .sec li { font-size: 22px; line-height: 1.4; color: #333; padding-left: 18px; position: relative; }
+.gw-team.v3 .sec li::before { content: ""; position: absolute; left: 0; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.gw-team.v3 .mem.b .sec li::before { background: #2b3a67; }
+.gw-team.v3 .chips { margin-top: 16px; display: flex; gap: 10px; }
+.gw-team.v3 .chips span { font-size: 19px; font-weight: 800; background: #fff; border-radius: 999px; padding: 7px 16px; box-shadow: 0 4px 10px rgba(0,0,0,.06); }
+.gw-team.v3 { bottom: calc(var(--foot) + 44px); grid-template-rows: minmax(0, 1fr); }
+.gw-team.v3 .mem { grid-template-columns: 320px minmax(0, 1fr); }
+.gw-team.v3 .char { width: 320px; height: 320px; }
