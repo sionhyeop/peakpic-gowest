@@ -555,3 +555,6 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .gw-pitch .gw-en-side { gap: 14px; }
 .gw-pitch .gw-en-side .b { padding: 18px 22px; }
 .gw-en-strip { right: 660px; height: 200px; gap: 14px; }
+/* 요약 카드: 글은 붙이고 남는 높이는 사진에 */
+.gw-sum .gw-box.img figure { flex: 1 1 auto; height: auto; min-height: 170px; }
+.gw-sum .gw-box.img ul { margin-top: 18px; }
