@@ -578,3 +578,4 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .mailcard.shot { min-height: 0; overflow: hidden; }
 .mailcard.shot figure { flex: 1 1 auto; min-height: 0; }
 .mailcard.shot figure img { max-width: 100%; height: auto; }
+.mailcard.shot { overflow: visible; }
