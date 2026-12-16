@@ -572,3 +572,9 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .gw-mail .side { gap: 22px; }
 .gw-mail .side .mailcard { padding: 20px 24px; }
 .mailcard.shot .callout { left: 46%; top: 22%; }
+/* 캡처 이미지가 칸을 밀어내지 않게 */
+.gw-mail { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
+.gw-mail .thread { grid-template-rows: auto minmax(0, 1fr); }
+.mailcard.shot { min-height: 0; overflow: hidden; }
+.mailcard.shot figure { flex: 1 1 auto; min-height: 0; }
+.mailcard.shot figure img { max-width: 100%; height: auto; }
