@@ -632,3 +632,11 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .gw-easy.v2 .gw-box { display: flex; flex-direction: column; }
 .gw-easy.v2 .gw-box .inset { margin: 16px 0 0; flex: 1 1 auto; min-height: 0; border-radius: 14px; overflow: hidden; background: #fff; border: 6px solid #fff; box-shadow: 0 8px 20px rgba(0,0,0,.1); transform: rotate(-1deg); }
 .gw-easy.v2 .gw-box .inset img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
+/* 사진 원본 크기가 칸을 밀어내지 않게 */
+.gw-why.v3 { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); }
+.gw-why.v3 .bg3 { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr); }
+.gw-easy.v2 { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); }
+.gw-easy.v2 .gw-box .inset { position: relative; }
+.gw-easy.v2 .gw-box .inset img { position: absolute; inset: 0; }
+.gw-market.v2 { grid-template-columns: 760px minmax(0, 1fr); }
+.gw-market .collage { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr) 300px; }
