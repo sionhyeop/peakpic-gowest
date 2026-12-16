@@ -24,7 +24,7 @@
     var foot = document.createElement('div');
     foot.className = 'foot';
     foot.innerHTML =
-      '<div class="brand">Peakpic<span>비가시연구소 · Venture Frontier</span>' + (revLabel ? '<em class="rev"></em>' : '') + '</div>' +
+      '<div class="brand">Peakpic<span>비가시연구소 · K-네컷, 세계로</span>' + (revLabel ? '<em class="rev"></em>' : '') + '</div>' +
       '<div class="right"><span class="sec"></span>' +
       (pageNo[i] ? '<span class="page" title="두 번 눌러 쪽 번호로 이동">' + pad(pageNo[i]) + '<small>/ ' + pad(numbered) + '</small></span>' : '') + '</div>';
     foot.querySelector('.sec').textContent = s.getAttribute('data-section') || '';

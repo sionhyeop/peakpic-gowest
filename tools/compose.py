@@ -8,29 +8,35 @@ SOMA = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/dev/2026 soma
 soma = open(SOMA, encoding='utf-8').read()
 src = open(os.path.join(HERE, 'src.html'), encoding='utf-8').read()
 
-P2, P3, P4, P6 = '02 Peakpic', '03 국내 성과', '04 팀 · 실행력', '06 성과 활용'
+P1, P2, P3, P4, P5, P6 = '01 K-네컷, 세계로', '02 서비스', '03 국내 성과', '04 실행력', '05 탐방 계획', '06 세계로 확산'
 # 가져오는 쪽: 대주제 · 바꿀 문구
 BORROW = {
     'appx-visitor-flow': (P2, []),
     'booth-compare': (P2, []),
     'service': (P2, []),
-    'competitors': (P2, []),
-    'mirroring-arch': (P2, []),
-    'pose-dataset': (P2, []),
-    'ondevice-ai': (P2, []),
-    'research': (P2, []),
-    'photozone-arch': (P2, []),
-    'b2c-validation': (P3, [('5개국 출시, <em>4,056명</em>이 설치했습니다', '5개국 출시, <em>4,370명</em>이 설치했습니다'),
+    'b2c-validation': (P3, [('5개국 출시, <em>4,056명</em>이 설치했습니다', '미국 포함 5개국 출시, <em>4,370명</em>이 설치했습니다'),
                             ('2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 스토어 배포',
-                             '2026년 9월 Android · iOS 출시 · 미국 포함 5개국 · 12. 7. 기준 4,370명(그래프는 11. 22.까지)')]),
-    'journey': (P3, []),
-    'field-wave': (P3, []),
+                             '2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 · 12. 7. 기준 4,370명(그래프는 11. 22.까지)')]),
     'field-yuja': (P3, []),
     'field-gstar-store': (P3, []),
-    'user-feedback': (P3, [('중간점검 의견 “사용자 반응을 받아 개선할 것”에 따라, 스토어 리뷰', '출시 뒤 스토어 리뷰')]),
-    'field-outreach': (P4, []),
     'impact': (P6, []),
 }
+
+# 아이콘: <i data-ic="이름" class="…"></i> → Lucide(ISC) 아이콘. tools/icons/<이름>.svg에 모아 두고, 없으면 LUCIDE 폴더에서 만든다
+LUCIDE = os.environ.get('LUCIDE', os.path.expanduser('~/dev/2026sideproject/uoasis/node_modules/lucide-react/dist/esm/icons'))
+ICON_DIR = os.path.join(HERE, 'icons'); os.makedirs(ICON_DIR, exist_ok=True)
+
+
+def icon_body(name):
+    f = os.path.join(ICON_DIR, name + '.svg')
+    if not os.path.exists(f):
+        js = open(os.path.join(LUCIDE, name + '.js'), encoding='utf-8').read()
+        parts = []
+        for tag, attrs in re.findall(r'\[\s*"(\w+)",\s*\{([^}]*)\}\s*\]', js):
+            kv = re.findall(r'(\w+): "([^"]*)"', attrs)
+            parts.append('<%s %s/>' % (tag, ' '.join('%s="%s"' % (k, v) for k, v in kv if k != 'key')))
+        open(f, 'w').write(''.join(parts))
+    return open(f, encoding='utf-8').read()
 
 
 def grab(sid):
@@ -56,6 +62,14 @@ def adapt(sid, html):
 
 
 out = re.sub(r'<!--@borrow:([\w-]+)-->', lambda m: '<!-- 소마 최종발표에서: %s -->\n%s' % (m.group(1), adapt(m.group(1), grab(m.group(1)))), src)
+used = []
+def ic(m):
+    name, cls = m.group(1), (m.group(2) or '')
+    if name not in used: used.append(name)
+    return '<span class="gi %s"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-%s"/></svg></span>' % (cls.strip(), name)
+out = re.sub(r'<i data-ic="([\w-]+)"(?: class="([^"]*)")?></i>', ic, out)
+sprite = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="sketch" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.4"/></filter>' + ''.join('<symbol id="i-%s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">%s</symbol>' % (n, icon_body(n)) for n in used) + '</defs></svg>'
+out = sprite + '\n' + out
 for name in ('bay', 'sf'):
     svg = open(os.path.join(HERE, 'out', name + '.svg'), encoding='utf-8').read()
     out = out.replace('<!--@svg:%s-->' % name, svg)
