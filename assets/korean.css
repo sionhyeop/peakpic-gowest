@@ -285,7 +285,7 @@
 /* 10: 캡처가 잘리지 않게(바탕색을 캡처와 맞춤) */
 .gw-proof.v3 .pf.two figure { background: #f4f4f4; }
 .gw-proof.v3 .pf.two figure img { object-fit: contain; }
-.gw-proof.v3 .pf.two figure:has(img[src*="play"]) { background: #f8f9fe; }
+.gw-proof.v3 .pf.two figure:has(img[src*="play"]) { background: #f9fafe; }
 /* 14: 캐릭터 칸에 칩까지 모아 세로를 채움 */
 .gw-team.v3 .mem { grid-template-rows: auto auto minmax(0, 1fr) minmax(0, 1fr); column-gap: 26px; row-gap: 0; }
 .gw-team.v3 .info { display: contents; }
@@ -307,3 +307,8 @@
 .dcard header > div { flex: 1; }
 .dcard header p { display: flex; justify-content: space-between; }
 .dcard header p em { font-style: normal; color: var(--gray); }
+/* 18: 하루 동선도 칸을 꽉 채움 */
+.gw-day { display: flex; flex-direction: column; }
+.gw-day ol:not(.all-list) { flex: 1; align-content: space-evenly; margin-top: 8px; }
+.gw-day ol:not(.all-list) li { font-size: 22px; grid-template-columns: 142px 1fr auto; line-height: 1.36; }
+.gw-day ol.all-list { flex: 1; align-content: space-evenly; }
