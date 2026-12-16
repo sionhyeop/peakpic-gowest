@@ -39,6 +39,10 @@ def icon_body(name):
     return open(f, encoding='utf-8').read()
 
 
+# 가져온 쪽 제목(짧게)
+TITLES = {'appx-visitor-flow': '<em>QR 하나로</em> 네컷 5단계', 'booth-compare': '포토부스 대신 <em>QR코드</em>', 'service': '구도 · 타이밍 · 포즈, <em>찍히는 사람에게</em>', 'b2c-validation': '5개국 출시 · <em>4,370명</em> 설치', 'field-yuja': '고흥유자축제 나흘, <em>네컷 275건</em>', 'field-gstar-store': '축제 너머 <em>전시회 · 매장</em>으로', 'impact': '<em>K-놀이문화</em>, 네컷을 세계로'}
+
+
 def grab(sid):
     m = re.search(r'<section [^>]*data-id="%s"[^>]*>.*?\n</section>' % re.escape(sid), soma, re.S)
     if not m:
@@ -58,6 +62,8 @@ def adapt(sid, html):
         if a not in html:
             raise SystemExit('바꿀 문구가 없음(%s): %s' % (sid, a))
         html = html.replace(a, b)
+    if sid in TITLES:
+        html = re.sub(r'(<h2[^>]*>).*?(</h2>)', lambda m: m.group(1) + TITLES[sid] + m.group(2), html, 1, flags=re.S)
     return html
 
 
