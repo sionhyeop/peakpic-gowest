@@ -158,7 +158,7 @@ lab('Pacific Ocean', 37.36, -122.585, 'sea')
 lab('San Francisco Bay', 37.60, -122.30, 'bayname')
 for t, la, lo in [('San Francisco', 37.752, -122.505), ('Oakland', 37.795, -122.235), ('Berkeley', 37.885, -122.235),
                   ('Daly City', 37.690, -122.49), ('San Mateo', 37.555, -122.36), ('Redwood City', 37.488, -122.30),
-                  ('Palo Alto', 37.452, -122.215), ('Milpitas', 37.43, -121.90), ('Fremont', 37.55, -121.99),
+                  ('Fremont', 37.55, -121.99),
                   ('Half Moon Bay', 37.47, -122.47), ('Hayward', 37.665, -122.115)]:
     lab(t, la, lo, 'city')
 # 철도
@@ -210,7 +210,7 @@ o.append('<text class="sfboxt" x="%.1f" y="%.1f">시내 확대 ▸</text>' % (ax
 # 장소 표시 (시내 장소는 확대 지도에서)
 o.append('<g class="stops">')
 LABEL_POS = {'sfo': (14, 6, 'start'), 'kic': (16, -10, 'start'), 'sjsu': (14, 8, 'start'), 'hmart': (-14, 22, 'end'),
-             'stan': (-14, 8, 'end'), 'chm': (0, -16, 'middle'), 'meta': (14, -10, 'start'), 'pnp': (-14, 24, 'end'),
+             'stan': (-14, 8, 'end'), 'chm': (15, -9, 'start'), 'meta': (14, -10, 'start'), 'pnp': (-14, 24, 'end'),
              'kg': (-14, 26, 'end'), 'vf': (14, 22, 'start'), 'sky': (14, 6, 'start')}
 for k, (name, la, lo, st) in PLACES.items():
     if k in ('hotel', 'jtown', 'pier'): continue

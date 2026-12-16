@@ -22,8 +22,6 @@
 <text class="city" x="141.3" y="329.2">Daly City</text>
 <text class="city" x="282.6" y="514.4">San Mateo</text>
 <text class="city" x="347.8" y="606.3">Redwood City</text>
-<text class="city" x="440.2" y="655.6">Palo Alto</text>
-<text class="city" x="782.6" y="685.8">Milpitas</text>
 <text class="city" x="684.8" y="521.2">Fremont</text>
 <text class="city" x="163.0" y="631.0">Half Moon Bay</text>
 <text class="city" x="548.9" y="363.5">Hayward</text>
@@ -48,7 +46,7 @@
 <g class="stop field d2" data-stop="sjsu"><circle class="halo" cx="803.2" cy="815.9" r="17"/><circle class="pin" cx="803.2" cy="815.9" r="9"/><text class="sl" x="817.2" y="823.9" text-anchor="start">SJSU · San Jose</text></g>
 <g class="stop pend d2" data-stop="hmart"><circle class="halo" cx="684.8" cy="865.5" r="17"/><circle class="pin" cx="684.8" cy="865.5" r="9"/><text class="sl" x="670.8" y="887.5" text-anchor="end">LIFE4CUTS H Mart San Jose</text></g>
 <g class="stop field d3" data-stop="stan"><circle class="halo" cx="489.5" cy="689.2" r="17"/><circle class="pin" cx="489.5" cy="689.2" r="9"/><text class="sl" x="475.5" y="697.2" text-anchor="end">Stanford 캠퍼스</text></g>
-<g class="stop visit d3" data-stop="chm"><circle class="halo" cx="589.8" cy="707.4" r="17"/><circle class="pin" cx="589.8" cy="707.4" r="9"/><text class="sl" x="589.8" y="691.4" text-anchor="middle">Computer History Museum</text></g>
+<g class="stop visit d3" data-stop="chm"><circle class="halo" cx="589.8" cy="707.4" r="17"/><circle class="pin" cx="589.8" cy="707.4" r="9"/><text class="sl" x="604.8" y="698.4" text-anchor="start">Computer History Museum</text></g>
 <g class="stop ok d3" data-stop="meta"><circle class="halo" cx="512.6" cy="610.7" r="17"/><circle class="pin" cx="512.6" cy="610.7" r="9"/><text class="sl" x="526.6" y="600.7" text-anchor="start">Meta (Menlo Park)</text></g>
 <g class="stop pend d6" data-stop="pnp"><circle class="halo" cx="659.0" cy="745.4" r="17"/><circle class="pin" cx="659.0" cy="745.4" r="9"/><text class="sl" x="645.0" y="769.4" text-anchor="end">Plug and Play (Sunnyvale)</text></g>
 <g class="stop pend d6" data-stop="kg"><circle class="halo" cx="722.6" cy="789.9" r="17"/><circle class="pin" cx="722.6" cy="789.9" r="9"/><text class="sl" x="708.6" y="815.9" text-anchor="end">Bay Area K Group (Santa Clara)</text></g>

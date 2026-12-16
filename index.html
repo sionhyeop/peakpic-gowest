@@ -11,77 +11,72 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/app-icon/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/deck.css?v=c345e4a7">
 <link rel="stylesheet" href="assets/gowest.css?v=af284974">
+<link rel="stylesheet" href="assets/korean.css?v=aeeecf59">
 </head>
 <body>
 <div class="deck" id="deck">
 <div class="stage" id="stage">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="sketch" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.4"/></filter><symbol id="i-qr-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol><symbol id="i-trending-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol><symbol id="i-plane-takeoff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h20"/><path d="M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-badge-dollar-sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></symbol><symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></symbol><symbol id="i-dollar-sign" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol><symbol id="i-building-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol><symbol id="i-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol><symbol id="i-footprints" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></symbol><symbol id="i-chart-column-increasing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 17V9"/><path d="M18 17V5"/><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M8 17v-3"/></symbol><symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol><symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-landmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></symbol><symbol id="i-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol><symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></symbol><symbol id="i-coins" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol><symbol id="i-code-xml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol><symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol><symbol id="i-mail-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><path d="m16 19 2 2 4-4"/></symbol><symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol><symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-images" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></symbol><symbol id="i-lightbulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol><symbol id="i-presentation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></symbol><symbol id="i-repeat-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></symbol><symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol><symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol><symbol id="i-bed-double" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></symbol><symbol id="i-train-front" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol><symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol><symbol id="i-piggy-bank" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5z"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/><path d="M16 11h.01"/></symbol><symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol><symbol id="i-languages" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol><symbol id="i-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol></defs></svg>
 <!-- 1 표지 -->
-<section class="slide cover gw-cover" data-id="cover" data-part="도입" data-topic="표지" data-section="Venture Frontier">
-  <img class="usa" src="assets/img/usa-map.svg" alt="">
-  <svg class="flight" viewBox="0 0 1920 1080" aria-hidden="true"><path class="arc" d="M905,-20 Q850,300 1012,462"/><text x="930" y="64">ICN ✈ SFO</text></svg>
-  <div class="pin" style="left:1026px;top:473px"><b></b><b></b><i></i><span>San Francisco · Silicon Valley</span></div>
-  <div class="leader" style="left:1030px;top:490px;width:86px;transform:rotate(68deg)"></div>
-  <div class="lens" style="left:930px;top:575px"></div>
-  <p class="lens-cap" style="left:985px;top:890px">BAY AREA · 8 DAYS</p>
-  <div class="polaroid" style="left:1112px;top:120px;width:150px;transform:rotate(-7deg)"><img src="assets/img/fr/gs-0.jpg" alt=""><span>G-STAR 2026</span></div>
-  <div class="polaroid" style="left:1752px;top:232px;width:128px;transform:rotate(8deg)"><img src="assets/img/fr/gs-5.jpg" alt=""><span>QR 네컷</span></div>
-  <div class="ticket" style="left:1330px;top:70px"><div class="tl"><p>BOARDING PASS · 2 PAX</p><strong>ICN <i>✈</i> SFO</strong><small>2027. 1. 6.(수) → 1. 14.(목) · 이상협 · 이주연</small></div><div class="tr">GO WEST</div></div>
-  <div class="stamp" style="left:735px;top:28px"><b>K-4CUT</b><span>TO THE WORLD</span></div>
-  <img class="cover-art" src="assets/img/cover-art.webp" alt="Peakpic 앱 화면">
+<section class="slide cover gw-cover kr" data-id="cover" data-part="도입" data-topic="표지" data-section="Venture Frontier">
+  <img class="obong" src="assets/img/obong.svg" alt="">
   <div class="cover-text">
-    <p class="eyebrow">2026 Venture Frontier 해외 시장검증 · 2차 대면심사</p>
-    <img class="logo" src="assets/img/logo.webp" alt="PEAKPIC">
-    <h1>K-네컷,<br>이제 <em>세계로.</em></h1>
-    <p class="lead">QR 한 장으로 찍는 인생네컷 Peakpic,<br>첫 무대는 샌프란시스코 · 실리콘밸리</p>
-    <dl class="meta">
-      <div><dt>팀명</dt><dd>비가시연구소 · Peakpic Go West</dd></div>
-      <div><dt>탐방</dt><dd>이상협(IT융합학부 3) · 이주연(경영정보학과 4)</dd></div>
-      <div><dt>일정</dt><dd>2027. 1. 6.(수) ~ 1. 14.(목) · 현지 8일 · 48.5시간</dd></div>
-    </dl>
+    <p class="eyebrow">2026 Venture Frontier 해외 시장검증 · 2차 대면심사</p>
+    <img class="logo" src="assets/img/logo-clear.webp" alt="PEAKPIC">
+    <h1>K-⁠네컷,<br>이제 <em>세계로.</em></h1>
+    <p class="lead">QR 한 장으로 찍는 인생네컷, 첫 무대는 샌프란시스코 · 실리콘밸리</p>
   </div>
+  <img class="seal" src="assets/img/seal.svg" alt="케이네컷 낙관">
+  <figure class="fcard c1"><img src="assets/photos/yuja-4.webp" alt="고흥유자축제 방문객 네컷"></figure>
+  <figure class="fcard c2"><img src="assets/img/fr/gs-5.jpg" alt="G-STAR 2026 방문객 네컷"></figure>
+  <figure class="phone"><img src="assets/img/home-screen.webp" alt="Peakpic 앱 화면"></figure>
+  <figure class="fcard c3"><img src="assets/img/fr/gs-7.jpg" alt="G-STAR 2026 방문객 네컷"></figure>
+  <figure class="fcard c4"><img src="assets/img/fr/gs-0.jpg" alt="G-STAR 2026 방문객 네컷"></figure>
+  <div class="ticket"><div class="tl"><p>BOARDING PASS</p><strong>ICN <i>✈</i> SFO</strong></div>
+    <dl><div><dt>팀명</dt><dd>비가시연구소 · Peakpic Go West</dd></div><div><dt>탐방</dt><dd>이상협(IT융합학부 3) · 이주연(경영정보학과 4)</dd></div><div><dt>일정</dt><dd>2027. 1. 6.(수) ~ 1. 14.(목) · 현지 8일 · 48.5시간</dd></div></dl>
+    <div class="tr">GO WEST</div></div>
 </section>
 
 <!-- 2 한 장 요약 -->
 <section class="slide" data-id="summary" data-part="도입" data-topic="요약" data-section="한 장 요약">
   <header>
-    <p class="kicker"><b class="kc">한 장 요약</b><span class="kt">#K-네컷을 세계로</span></p>
-    <h2>K-네컷, <em>QR 한 장으로 세계로</em></h2>
+    <p class="kicker"><b class="kc">한 장 요약</b><span class="kt">#K-⁠네컷을 세계로</span></p>
+    <h2>K-⁠네컷, <em>QR 한 장으로 세계로</em></h2>
   </header>
   <div class="body gw-sum">
-    <article class="gw-box img"><figure><img src="assets/photos/yuja-2.webp" alt=""></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr-code"/></svg></span><p class="k">01 무엇을</p><h3>부스 없는 K-네컷,<br>QR 한 장 포토존</h3>
-      <ul><li>방문객이 자기 폰으로 바로 네컷</li><li>고흥유자축제 입장 411 → 저장 275</li><li>설치 4,370명 · 특허 3건 · 첫 매출</li></ul></article>
-    <article class="gw-box img"><figure><img src="assets/img/fr/gs-7.jpg" alt="" style="object-position:50% 30%"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg></span><p class="k">02 왜 미국</p><h3>K-네컷 부스가 번지는<br>베이 지역</h3>
-      <ul><li>한국식 부스가 SF · 산호세로 확산</li><li>5개국 중 미국 사용량 3위</li><li>국내 지표로 모르는 3가지 확인</li></ul></article>
-    <article class="gw-box img"><figure><img src="assets/photos/gstar-1.jpg" alt="" style="object-position:50% 40%"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg></span><p class="k">03 어떻게</p><h3>8일 · 48.5시간<br>현장에서 직접</h3>
-      <ul><li>관광지 · 캠퍼스 체험, 매장 제안</li><li>확정 3곳: KIC · KOTRA · Meta</li><li>설문 · 인터뷰 · 간담회 영어로</li></ul></article>
-    <article class="gw-box img peach"><figure><img src="assets/photos/wave-2.webp" alt=""></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-target"/></svg></span><p class="k">04 얻는 것</p><h3>세계로 가는<br>첫 번째 숫자</h3>
-      <ul><li>설문 100명 · 인터뷰 20명</li><li>점주 5곳 · 무료 파일럿 3곳</li><li>미국 가격표 · 진출 체크리스트</li></ul></article>
+    <article class="gw-box img"><figure><img src="assets/photos/yuja-4.webp" alt="고흥유자축제 방문객 네컷" style="object-position:50% 9%"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr-code"/></svg></span><p class="k">01 무엇을</p><h3>부스 없는 K-⁠네컷,<br>QR 한 장 포토존</h3>
+      <ul><li>방문객이 자기 폰으로 바로 네컷</li><li>축제 입장 411 → 저장 275</li><li>설치 4,370명 · 특허 3건 · 첫 매출</li></ul></article>
+    <article class="gw-box img"><figure><img src="assets/img/obong.svg" alt="금문교와 일월오봉도 그림" style="object-position:0 100%;transform:scale(1.5);transform-origin:20% 88%"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg></span><p class="k">02 왜 미국</p><h3>K-⁠네컷 부스가 번지는<br>베이 지역</h3>
+      <ul><li>한국식 부스가 SF · 산호세로 확산</li><li>5개국 중 미국 사용량 3위</li><li>국내 지표로 모르는 3가지 확인</li></ul></article>
+    <article class="gw-box img"><figure><img src="assets/photos/wave-2.webp" alt="박람회에서 방문객에게 설명하는 장면" style="object-position:50% 45%"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-route"/></svg></span><p class="k">03 어떻게</p><h3>8일 · 48.5시간<br>현장에서 직접</h3>
+      <ul><li>관광지 · 캠퍼스 체험, 매장 제안</li><li>확정 3곳: KIC · KOTRA · Meta</li><li>설문 · 인터뷰 · 간담회 영어로</li></ul></article>
+    <article class="gw-box img peach"><figure><img src="assets/img/journey-survey.webp" alt="국내 설문 결과" style="object-position:0 0"></figure><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-target"/></svg></span><p class="k">04 얻는 것</p><h3>세계로 가는<br>첫 번째 숫자</h3>
+      <ul><li>설문 100명 · 인터뷰 20명</li><li>점주 5곳 · 무료 파일럿 3곳</li><li>미국 가격표 · 진출 체크리스트</li></ul></article>
   </div>
-  <div class="gw-sum-line"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkles"/></svg></span><p>한국 놀이문화인 네컷을 <em>부스 없이 QR 한 장으로</em> 해외에 퍼뜨립니다. 그 첫 검증을 미국에서, 약속 없이도 8일 내내 현지 사용자를 직접 만나며 합니다.</p></div>
+  <div class="gw-sum-line"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkles"/></svg></span><p>한국의 놀이문화 네컷을 <em>부스 없이 QR 한 장으로</em> 세계에, 그 첫 검증 무대가 <em>미국</em></p></div>
 </section>
 
 <!-- 3 경위 -->
 <section class="slide" data-id="why-story" data-part="01 K-네컷, 세계로" data-topic="경위" data-section="01 K-네컷, 세계로">
   <header>
-    <p class="kicker"><b class="kc">01 K-네컷, 세계로</b><span class="kt">#미국을 보게 된 경위</span></p>
+    <p class="kicker"><b class="kc">01 K-⁠네컷, 세계로</b><span class="kt">#미국을 보게 된 경위</span></p>
     <h2>국내 7개월, <em>미국 사용량 3위</em></h2>
-    <p class="sub">문제 확인부터 출시 · 현장 검증까지 7개월, 그다음 질문은 “해외에서도 통하는가”</p>
+    <p class="sub">문제 확인부터 출시 · 현장 검증까지 7개월, 그다음 질문은 “해외에서도 통하는가”</p>
   </header>
   <div class="body gw-story v2">
     <ol class="gw-tl">
-      <li><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clipboard-list"/></svg></span><p class="m">2026. 6.</p><h4>문제 확인</h4><p>설문 54명 중 <b>85.2%</b>가 원하는 구도가 안 나와 다시 찍은 경험</p></li>
-      <li><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></span><p class="m">9월</p><h4><em>미국 포함</em> 5개국 출시</h4><p>Android · iOS, 한국 · 필리핀 · 베트남 · 미국 · 일본 스토어</p></li>
-      <li><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-megaphone"/></svg></span><p class="m">10월</p><h4>미국 랜딩 · 메타 광고</h4><p>앱 다국어 · 현지 랜딩 · 광고 집행, 개인사업자 등록</p></li>
-      <li><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg></span><p class="m">11월</p><h4>축제 · 박람회 QR 네컷</h4><p>고흥유자축제 411 → 275, G-STAR 63건, 특허 3건 출원</p></li>
-      <li class="us"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trending-up"/></svg></span><p class="m">12월</p><h4>미국 사용량 <em>3위</em></h4><p>5개국 중 미국 3위, 베이 지역 한국식 네컷 부스 확산 확인</p></li>
-      <li class="us"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane-takeoff"/></svg></span><p class="m">2027. 1.</p><h4><em>현지 검증</em></h4><p>샌프란시스코 · 실리콘밸리 8일, 하반기 미국 진출 전 확인</p></li>
+      <li><figure><img src="assets/photos/bad-1.jpg" alt="구도가 어긋난 사진을 보는 폰 화면" style="object-position:50% 42%"></figure><p class="m"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clipboard-list"/></svg></span>2026. 6.</p><h4>문제 확인</h4><p>설문 54명 중 <b>85.2%</b>, 구도가 안 나와 다시 찍은 경험</p></li>
+      <li><figure><img src="assets/img/home-features.webp" alt="앱 첫 화면" style="object-position:50% 0"></figure><p class="m"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></span>9월</p><h4>5개국 <em>출시</em></h4><p>한국 · 필리핀 · 베트남 · <b>미국</b> · 일본, Android · iOS</p></li>
+      <li><figure><img src="assets/img/ad-couple.webp" alt="메타 광고 소재" style="object-position:50% 12%"></figure><p class="m"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-megaphone"/></svg></span>10월</p><h4>미국 랜딩 · 광고</h4><p>앱 다국어 · 현지 랜딩 · 메타 광고, 개인사업자 등록</p></li>
+      <li><figure><img src="assets/photos/yuja-1.jpg" alt="고흥유자축제 QR 배너" style="object-position:50% 60%"></figure><p class="m"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg></span>11월</p><h4>축제 · 박람회 운영</h4><p>고흥 <b>275건</b> · G-⁠STAR <b>63건</b>, 특허 3건 출원</p></li>
+      <li class="us"><figure><img src="assets/img/fr/play-installs.png" alt="Google Play Console 총 설치 수" style="object-position:0 0"></figure><p class="m"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trending-up"/></svg></span>12월</p><h4>미국 사용량 <em>3위</em></h4><p>5개국 중 3위, 베이 지역 한국식 네컷 부스 확산 확인</p></li>
+      <li class="us"><figure><img src="assets/img/obong.svg" alt="금문교 그림" style="object-position:12% 100%"></figure><p class="m"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane-takeoff"/></svg></span>2027. 1.</p><h4><em>현지 검증</em></h4><p>샌프란시스코 · 실리콘밸리 8일, 하반기 진출 전 확인</p></li>
     </ol>
     <div class="q3">
       <div class="lead-box"><p>그런데 국내 지표만으로는</p><h3>해외 진출 전에<br>알 수 없는 3가지</h3></div>
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><div><h3>① 수요</h3><p class="t">미국 20대도 <strong>찍히는 사람의 촬영 통제권</strong>을 원하는가</p></div></article>
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-badge-dollar-sign"/></svg></span><div><h3>② 지불의향</h3><p class="t">2장 약 US$10 시장에서 <strong>네컷에 얼마를</strong> 내는가</p></div></article>
-      <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span><div><h3>③ B2B 도입</h3><p class="t">부스 없는 <strong>QR 포토존</strong>을 현지 매장 · 행사가 받는가</p></div></article>
+      <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span><div><h3>③ B2B 도입</h3><p class="t">부스 없는 <strong>QR 포토존</strong>을 현지 매장 · 행사가 받는가</p></div></article>
     </div>
   </div>
 </section>
@@ -89,30 +84,31 @@
 <!-- 4 베이 지역 네컷 시장 -->
 <section class="slide" data-id="why-market" data-part="01 K-네컷, 세계로" data-topic="시장" data-section="01 K-네컷, 세계로">
   <header>
-    <p class="kicker"><b class="kc">01 K-네컷, 세계로</b><span class="kt">#왜 샌프란시스코 · 실리콘밸리</span></p>
-    <h2>베이 지역, <em>K-네컷 부스 확산</em></h2>
-    <p class="sub">K-네컷이 이미 자리 잡기 시작한 곳에서, 부스 없는 QR 네컷이 통하는지 확인합니다</p>
+    <p class="kicker"><b class="kc">01 K-⁠네컷, 세계로</b><span class="kt">#왜 샌프란시스코 · 실리콘밸리</span></p>
+    <h2>베이 지역, <em>K-⁠네컷 부스 확산</em></h2>
+    <p class="sub">K-⁠네컷이 이미 자리 잡기 시작한 곳에서, 부스 없는 QR 네컷의 첫 검증</p>
   </header>
   <div class="body gw-market v2">
-    <div class="collage">
-      <figure class="banner"><img src="assets/photos/gstar-1.jpg" alt="G-STAR 2026 Peakpic QR 네컷 배너"><span>우리가 만든 K-네컷 포토존 · G-STAR 2026</span></figure>
+    <div class="collage v3">
+      <figure class="banner"><img src="assets/photos/gstar-1.jpg" alt="G-STAR 2026 Peakpic QR 네컷 배너"><span>G-⁠STAR 2026 우리 QR 배너</span></figure>
       <figure class="fc"><img src="assets/img/fr/gs-0.jpg" alt="G-STAR 코스어 네컷"></figure>
       <figure class="fc"><img src="assets/img/fr/gs-3.jpg" alt="G-STAR 코스어 네컷"></figure>
       <figure class="fc"><img src="assets/img/fr/gs-5.jpg" alt="G-STAR 코스어 네컷"></figure>
       <figure class="fc"><img src="assets/img/fr/gs-7.jpg" alt="G-STAR 코스어 네컷"></figure>
+      <p class="cap">방문객이 자기 폰으로 찍은 <b>K-⁠네컷</b></p>
     </div>
     <div class="right">
       <div class="facts">
-        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dollar-sign"/></svg></span><p class="gw-big">$10</p><h3>네컷 2장 가격(약)</h3><p class="t">SF Japantown · 산호세 H Mart 등 LIFE4CUTS 매장에서 가격 · 이용 행태 관찰</p></article>
-        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><p class="gw-big">20대</p><h3>K-컬처 고객이 한곳에</h3><p class="t">아시아계 · 비아시아계 20대, 관광객, 1월 초 개강한 Stanford · Berkeley 학생</p></article>
-        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building-2"/></svg></span><p class="gw-big">1곳</p><h3>기술 · 투자 생태계</h3><p class="t">Meta 현직자, KIC · KOTRA, 액셀러레이터 · 한인 투자자가 기차로 닿는 거리</p></article>
+        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dollar-sign"/></svg></span><p class="gw-big">$10</p><h3>네컷 2장 가격(약)</h3><p class="t">SF · 산호세 LIFE4CUTS 매장에서 직접 관찰</p></article>
+        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><p class="gw-big">20대</p><h3>K-⁠컬처 고객이 한곳에</h3><p class="t">Stanford · Berkeley 학생과 관광객, 1월 초 개강</p></article>
+        <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building-2"/></svg></span><p class="gw-big">1곳</p><h3>기술 · 투자 생태계</h3><p class="t">Meta · KIC · KOTRA · 투자자가 기차로 닿는 거리</p></article>
       </div>
       <div class="unk">
         <p>현장에서 직접 확인할 것</p>
         <ol>
-          <li><b>1</b><span>미국 20대도 찍히는 사람이 직접 조종하길 원하는가<small>설문 100명 · 심층 인터뷰 20명</small></span></li>
-          <li><b>2</b><span>US$10 포토부스 옆에서 네컷 · Pro 구독에 얼마를 내는가<small>1회 지불의향 · 구독 적정가 → 미국판 가격표</small></span></li>
-          <li><b>3</b><span>점주가 부스 대신 QR 포스터 한 장을 걸겠는가<small>점주 인터뷰 5곳 · 무료 파일럿 수락 3곳</small></span></li>
+          <li><b>1</b><span>미국 20대도 찍히는 사람이 직접 조종하길 원하는가<small>설문 100명 · 심층 인터뷰 20명</small></span></li>
+          <li><b>2</b><span>US$10 포토부스 옆에서 네컷 · Pro 구독에 얼마를 내는가<small>1회 지불의향 · 구독 적정가 → 미국판 가격표</small></span></li>
+          <li><b>3</b><span>점주가 부스 대신 QR 포스터 한 장을 걸겠는가<small>점주 인터뷰 5곳 · 무료 파일럿 수락 3곳</small></span></li>
         </ol>
       </div>
     </div>
@@ -122,17 +118,17 @@
 <!-- 5 미국에서 검증하기 쉬운 이유 -->
 <section class="slide" data-id="why-easy" data-part="01 K-네컷, 세계로" data-topic="검증 용이성" data-section="01 K-네컷, 세계로">
   <header>
-    <p class="kicker"><b class="kc">01 K-네컷, 세계로</b><span class="kt">#현장 검증이 쉬운 아이템</span></p>
+    <p class="kicker"><b class="kc">01 K-⁠네컷, 세계로</b><span class="kt">#현장 검증이 쉬운 아이템</span></p>
     <h2>준비물은 <em>QR 한 장</em></h2>
-    <p class="sub">부스도, 장비도, 사전 약속도 필요 없어 미국에서 검증하기 가장 쉬운 아이템입니다. 8일이면 설문 100명 · 인터뷰 20명을 채웁니다</p>
+    <p class="sub">부스 · 장비 · 사전 약속 없이 바로 검증, 8일 목표 설문 100명 · 인터뷰 20명</p>
   </header>
   <div class="body gw-easy v2">
-    <article class="gw-box hero ph"><img class="bg" src="assets/photos/yuja-1.jpg" alt=""><span class="gi w"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr-code"/></svg></span><p class="n">01 준비물</p><h3>필요한 건 <em>QR 포스터 한 장</em></h3><p class="t">기계를 옮길 필요 없이 캐리어에 <strong>포스터 · 엑스배너</strong>만. 어디서든 포토존이 열립니다</p></article>
-    <article class="gw-box ph dk"><img class="bg" src="assets/photos/bad-1.jpg" alt=""><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span><p class="n">02 고객</p><h3>손님은 <em>자기 폰</em>으로</h3><p class="t">앱 설치 · 회원가입 없이 웹에서 바로 촬영 · 저장. <strong>iPhone · Android, 미국 통신망</strong> 그대로</p></article>
-    <article class="gw-box ph dk"><img class="bg" src="assets/photos/wave-2.webp" alt=""><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-footprints"/></svg></span><p class="n">03 장소</p><h3><em>약속 없이</em> 어디서든</h3><p class="t">관광지 · 캠퍼스 · 쇼핑몰에서 지나가는 사람에게 2분 체험. 회신이 늦어도 <strong>일정은 그대로</strong></p></article>
-    <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart-column-increasing"/></svg></span><p class="n">04 측정</p><h3>결과가 <em>숫자로</em> 남는다</h3><p class="t">입장 → 촬영 → 저장 전환율, 연결 성공률 · 지연(ms)이 <strong>관리자 지표 · 앱 로그</strong>에 자동 기록</p><figure class="inset"><img src="assets/img/admin-metrics.webp" alt="관리자 지표 화면"></figure></article>
-    <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scale"/></svg></span><p class="n">05 비교</p><h3><em>국내 기준선</em>이 이미 있다</h3><p class="t">고흥 전환율 <strong>67%</strong> · WAVE 사용 의향 <strong>93.2%</strong> · 지연 <strong>167~201ms</strong>와 같은 지표로 비교</p><figure class="inset"><img src="assets/photos/latency-1.webp" alt="지연 측정 화면"></figure></article>
-    <article class="gw-box peach"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-badge-check"/></svg></span><p class="n">06 준비</p><h3>이미 <em>미국 스토어</em>에 있다</h3><p class="t">미국 포함 5개국 출시. 영문 빌드 · 미국 전용 프레임 · 영문 설문으로 <strong>설치 · 구독까지</strong> 시험</p><figure class="inset"><img src="assets/img/fr/installs.jpg" alt="스토어 콘솔 설치 화면"></figure></article>
+    <article class="gw-box hero ph"><img class="bg" src="assets/photos/yuja-1.jpg" alt=""><span class="gi w"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-qr-code"/></svg></span><p class="n">01 준비물</p><h3>필요한 건 <em>QR 포스터 한 장</em></h3><p class="t">기계를 옮길 필요 없이 캐리어에 <strong>포스터 · 엑스배너</strong>만. 어디서든 포토존이 열립니다</p></article>
+    <article class="gw-box ph dk"><img class="bg" src="assets/photos/bad-1.jpg" alt=""><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span><p class="n">02 고객</p><h3>손님은 <em>자기 폰</em>으로</h3><p class="t">앱 설치 · 회원가입 없이 웹에서 바로 촬영 · 저장. <strong>iPhone · Android, 미국 통신망</strong> 그대로</p></article>
+    <article class="gw-box ph dk"><img class="bg" src="assets/photos/wave-2.webp" alt=""><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-footprints"/></svg></span><p class="n">03 장소</p><h3><em>약속 없이</em> 어디서든</h3><p class="t">관광지 · 캠퍼스 · 쇼핑몰에서 지나가는 사람에게 2분 체험. 회신이 늦어도 <strong>일정은 그대로</strong></p></article>
+    <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart-column-increasing"/></svg></span><p class="n">04 측정</p><h3>결과가 <em>숫자로</em> 남는다</h3><p class="t">입장 → 촬영 → 저장 전환율, 연결 성공률 · 지연(ms)이 <strong>관리자 지표 · 앱 로그</strong>에 자동 기록</p><figure class="inset"><img src="assets/img/fr/crop-metrics.png" alt="관리자 지표 화면"></figure></article>
+    <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-scale"/></svg></span><p class="n">05 비교</p><h3><em>국내 기준선</em>이 이미 있다</h3><p class="t">고흥 전환율 <strong>67%</strong> · WAVE 사용 의향 <strong>93.2%</strong> · 지연 <strong>167~201ms</strong>와 같은 지표로 비교</p><figure class="inset"><img src="assets/img/fr/crop-latency.jpg" alt="지연 측정 화면"></figure></article>
+    <article class="gw-box peach"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-badge-check"/></svg></span><p class="n">06 준비</p><h3>이미 <em>미국 스토어</em>에 있다</h3><p class="t">미국 포함 5개국 출시. 영문 빌드 · 미국 전용 프레임 · 영문 설문으로 <strong>설치 · 구독까지</strong> 시험</p><figure class="inset"><img src="assets/img/fr/crop-installs.png" alt="스토어 콘솔 설치 화면"></figure></article>
   </div>
 </section>
 
@@ -141,6 +137,7 @@
   <header>
     <p class="kicker"><b class="kc">02 서비스</b><span class="kt">#수행 과정</span><span class="kt">#QR 포토존 사용법</span></p>
     <h2><em>QR 하나로</em> 네컷 5단계</h2>
+    <p class="sub">앱 설치 · 회원가입 없이, 방문객 자기 폰으로 스캔부터 저장까지</p>
   </header>
   <div class="body vflow">
     <figure class="fig"><img src="assets/img/visitor-flow.webp" alt="포토존 방문객 화면 흐름: QR 스캔 → 프레임 선택 → 빈칸 탭 → 셔터 누르기 → 함께 다운로드"></figure>
@@ -151,30 +148,31 @@
   <header>
     <p class="kicker"><b class="kc">02 서비스</b><span class="kt">#우리의 B안</span></p>
     <h2>포토부스 대신 <em>QR코드</em></h2>
+    <p class="sub">기계 · 공간 · 인화지 없이 포스터 한 장으로 여는 포토존</p>
   </header>
   <div class="body bz3 has-foot">
-    <article class="bz us"><div class="bz-ill iso"><svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="손님들 옆에 포스터 한 장(QR, 예시 peakpic.app/go/soma17)만 세워 둔 모습"><defs><linearGradient id="i21aw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3d1cd"/></linearGradient><radialGradient id="i21awh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc7"/></radialGradient><linearGradient id="i21ag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c7c3"/><stop offset="1" stop-color="#8f8c87"/></linearGradient><radialGradient id="i21agh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#d6d4d0"/><stop offset="1" stop-color="#8f8c87"/></radialGradient><linearGradient id="i21ad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b5b5b"/><stop offset="1" stop-color="#1f1f1f"/></linearGradient><radialGradient id="i21adh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#1f1f1f"/></radialGradient><linearGradient id="i21abt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset="1" stop-color="#3c3c3c"/></linearGradient><linearGradient id="i21abl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#262626"/></linearGradient><linearGradient id="i21abr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#171717"/></linearGradient><filter id="i21ash" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g transform="matrix(1.300,0,0,1.300,-78.0,-53.7)"><polygon points="260.0,-582.0 1900.0,238.0 260.0,1058.0 -1380.0,238.0" fill="#f2f0ec"/><g stroke="#e7e4df" stroke-width="1"><line x1="260.0" y1="-582.0" x2="-1380.0" y2="238.0"/><line x1="300.0" y1="-562.0" x2="-1340.0" y2="258.0"/><line x1="340.0" y1="-542.0" x2="-1300.0" y2="278.0"/><line x1="380.0" y1="-522.0" x2="-1260.0" y2="298.0"/><line x1="420.0" y1="-502.0" x2="-1220.0" y2="318.0"/><line x1="460.0" y1="-482.0" x2="-1180.0" y2="338.0"/><line x1="500.0" y1="-462.0" x2="-1140.0" y2="358.0"/><line x1="540.0" y1="-442.0" x2="-1100.0" y2="378.0"/><line x1="580.0" y1="-422.0" x2="-1060.0" y2="398.0"/><line x1="620.0" y1="-402.0" x2="-1020.0" y2="418.0"/><line x1="660.0" y1="-382.0" x2="-980.0" y2="438.0"/><line x1="700.0" y1="-362.0" x2="-940.0" y2="458.0"/><line x1="740.0" y1="-342.0" x2="-900.0" y2="478.0"/><line x1="780.0" y1="-322.0" x2="-860.0" y2="498.0"/><line x1="820.0" y1="-302.0" x2="-820.0" y2="518.0"/><line x1="860.0" y1="-282.0" x2="-780.0" y2="538.0"/><line x1="900.0" y1="-262.0" x2="-740.0" y2="558.0"/><line x1="940.0" y1="-242.0" x2="-700.0" y2="578.0"/><line x1="980.0" y1="-222.0" x2="-660.0" y2="598.0"/><line x1="1020.0" y1="-202.0" x2="-620.0" y2="618.0"/><line x1="1060.0" y1="-182.0" x2="-580.0" y2="638.0"/><line x1="1100.0" y1="-162.0" x2="-540.0" y2="658.0"/><line x1="1140.0" y1="-142.0" x2="-500.0" y2="678.0"/><line x1="1180.0" y1="-122.0" x2="-460.0" y2="698.0"/><line x1="1220.0" y1="-102.0" x2="-420.0" y2="718.0"/><line x1="1260.0" y1="-82.0" x2="-380.0" y2="738.0"/><line x1="1300.0" y1="-62.0" x2="-340.0" y2="758.0"/><line x1="1340.0" y1="-42.0" x2="-300.0" y2="778.0"/><line x1="1380.0" y1="-22.0" x2="-260.0" y2="798.0"/><line x1="1420.0" y1="-2.0" x2="-220.0" y2="818.0"/><line x1="1460.0" y1="18.0" x2="-180.0" y2="838.0"/><line x1="1500.0" y1="38.0" x2="-140.0" y2="858.0"/><line x1="1540.0" y1="58.0" x2="-100.0" y2="878.0"/><line x1="1580.0" y1="78.0" x2="-60.0" y2="898.0"/><line x1="1620.0" y1="98.0" x2="-20.0" y2="918.0"/><line x1="1660.0" y1="118.0" x2="20.0" y2="938.0"/><line x1="1700.0" y1="138.0" x2="60.0" y2="958.0"/><line x1="1740.0" y1="158.0" x2="100.0" y2="978.0"/><line x1="1780.0" y1="178.0" x2="140.0" y2="998.0"/><line x1="1820.0" y1="198.0" x2="180.0" y2="1018.0"/><line x1="1860.0" y1="218.0" x2="220.0" y2="1038.0"/><line x1="1900.0" y1="238.0" x2="260.0" y2="1058.0"/><line x1="260.0" y1="-582.0" x2="1900.0" y2="238.0"/><line x1="220.0" y1="-562.0" x2="1860.0" y2="258.0"/><line x1="180.0" y1="-542.0" x2="1820.0" y2="278.0"/><line x1="140.0" y1="-522.0" x2="1780.0" y2="298.0"/><line x1="100.0" y1="-502.0" x2="1740.0" y2="318.0"/><line x1="60.0" y1="-482.0" x2="1700.0" y2="338.0"/><line x1="20.0" y1="-462.0" x2="1660.0" y2="358.0"/><line x1="-20.0" y1="-442.0" x2="1620.0" y2="378.0"/><line x1="-60.0" y1="-422.0" x2="1580.0" y2="398.0"/><line x1="-100.0" y1="-402.0" x2="1540.0" y2="418.0"/><line x1="-140.0" y1="-382.0" x2="1500.0" y2="438.0"/><line x1="-180.0" y1="-362.0" x2="1460.0" y2="458.0"/><line x1="-220.0" y1="-342.0" x2="1420.0" y2="478.0"/><line x1="-260.0" y1="-322.0" x2="1380.0" y2="498.0"/><line x1="-300.0" y1="-302.0" x2="1340.0" y2="518.0"/><line x1="-340.0" y1="-282.0" x2="1300.0" y2="538.0"/><line x1="-380.0" y1="-262.0" x2="1260.0" y2="558.0"/><line x1="-420.0" y1="-242.0" x2="1220.0" y2="578.0"/><line x1="-460.0" y1="-222.0" x2="1180.0" y2="598.0"/><line x1="-500.0" y1="-202.0" x2="1140.0" y2="618.0"/><line x1="-540.0" y1="-182.0" x2="1100.0" y2="638.0"/><line x1="-580.0" y1="-162.0" x2="1060.0" y2="658.0"/><line x1="-620.0" y1="-142.0" x2="1020.0" y2="678.0"/><line x1="-660.0" y1="-122.0" x2="980.0" y2="698.0"/><line x1="-700.0" y1="-102.0" x2="940.0" y2="718.0"/><line x1="-740.0" y1="-82.0" x2="900.0" y2="738.0"/><line x1="-780.0" y1="-62.0" x2="860.0" y2="758.0"/><line x1="-820.0" y1="-42.0" x2="820.0" y2="778.0"/><line x1="-860.0" y1="-22.0" x2="780.0" y2="798.0"/><line x1="-900.0" y1="-2.0" x2="740.0" y2="818.0"/><line x1="-940.0" y1="18.0" x2="700.0" y2="838.0"/><line x1="-980.0" y1="38.0" x2="660.0" y2="858.0"/><line x1="-1020.0" y1="58.0" x2="620.0" y2="878.0"/><line x1="-1060.0" y1="78.0" x2="580.0" y2="898.0"/><line x1="-1100.0" y1="98.0" x2="540.0" y2="918.0"/><line x1="-1140.0" y1="118.0" x2="500.0" y2="938.0"/><line x1="-1180.0" y1="138.0" x2="460.0" y2="958.0"/><line x1="-1220.0" y1="158.0" x2="420.0" y2="978.0"/><line x1="-1260.0" y1="178.0" x2="380.0" y2="998.0"/><line x1="-1300.0" y1="198.0" x2="340.0" y2="1018.0"/><line x1="-1340.0" y1="218.0" x2="300.0" y2="1038.0"/><line x1="-1380.0" y1="238.0" x2="260.0" y2="1058.0"/></g><ellipse cx="242.0" cy="168.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-2.61s"><path d="M229.0 164.0 V140.0 Q229.0 127.0 242.0 127.0 Q255.0 127.0 255.0 140.0 V164.0 Q242.0 170.0 229.0 164.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="242.0" cy="117.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="166.0" cy="192.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.02s"><path d="M153.0 188.0 V164.0 Q153.0 151.0 166.0 151.0 Q179.0 151.0 179.0 164.0 V188.0 Q166.0 194.0 153.0 188.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="166.0" cy="141.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="242.0" cy="206.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.00s"><path d="M229.0 202.0 V178.0 Q229.0 165.0 242.0 165.0 Q255.0 165.0 255.0 178.0 V202.0 Q242.0 208.0 229.0 202.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="242.0" cy="155.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="138.0" cy="244.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.55s"><path d="M125.0 240.0 V216.0 Q125.0 203.0 138.0 203.0 Q151.0 203.0 151.0 216.0 V240.0 Q138.0 246.0 125.0 240.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="138.0" cy="193.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="220.0" cy="249.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-2.08s"><path d="M207.0 245.0 V221.0 Q207.0 208.0 220.0 208.0 Q233.0 208.0 233.0 221.0 V245.0 Q220.0 251.0 207.0 245.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="220.0" cy="198.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="352" cy="334" rx="87" ry="14" fill="#000" fill-opacity=".18" filter="url(#i21ash)"/><path d="M306 328 L318 314 H386 L398 328 Z" fill="#cfccc7"/><polygon points="431.0,90.0 443.0,96.0 443.0,322.0 431.0,316.0" fill="#b83a12"/><rect x="273" y="84" width="158" height="232" rx="12" fill="#f4511e"/><rect x="283" y="94" width="138" height="138" rx="7" fill="#fff"/><svg x="286" y="97" width="132" height="132" viewBox="0 0 41 41" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h41v41H0z"/><path stroke="#000000" d="M4 4.5h7m1 0h1m6 0h1m1 0h2m3 0h3m1 0h7M4 5.5h1m5 0h1m2 0h1m1 0h2m1 0h1m2 0h2m4 0h1m2 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m3 0h2m1 0h1m4 0h1m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h4m8 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m2 0h4m1 0h1m1 0h2m1 0h2m1 0h1m3 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m3 0h1m1 0h1m1 0h2m2 0h3m5 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 11.5h6m1 0h2m1 0h4m1 0h1M6 12.5h1m1 0h3m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m2 0h1M4 13.5h1m1 0h2m3 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h2M5 14.5h1m1 0h4m3 0h3m1 0h2m4 0h1m1 0h1m5 0h1m1 0h3M5 15.5h3m3 0h1m4 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m4 0h1M5 16.5h1m1 0h1m1 0h2m2 0h1m2 0h2m1 0h1m2 0h3m1 0h5m1 0h2m2 0h1M7 17.5h3m1 0h1m1 0h1m4 0h3m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h2M5 18.5h2m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m1 0h2m1 0h1m3 0h3m1 0h4M5 19.5h5m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m2 0h1m2 0h1M6 20.5h6m5 0h1m1 0h1m1 0h2m2 0h3m1 0h2m2 0h1m1 0h1M4 21.5h3m7 0h2m2 0h3m2 0h2m4 0h2m2 0h4M4 22.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m2 0h5m3 0h1m1 0h1m2 0h3M4 23.5h1m1 0h3m2 0h3m3 0h2m4 0h3m3 0h2m1 0h1M4 24.5h2m2 0h1m1 0h4m2 0h1m3 0h2m2 0h2m3 0h1m3 0h1m1 0h1M9 25.5h1m1 0h1m1 0h2m3 0h2m3 0h1m3 0h1m1 0h1m6 0h1M4 26.5h1m1 0h2m2 0h2m1 0h3m1 0h1m2 0h1m2 0h1m1 0h1m4 0h7M5 27.5h1m2 0h1m2 0h1m1 0h3m2 0h2m3 0h1m1 0h3m1 0h1m1 0h1M4 28.5h1m1 0h1m1 0h3m3 0h2m1 0h3m2 0h2m1 0h1m2 0h5m3 0h1M12 29.5h3m3 0h1m2 0h4m2 0h2m3 0h2m2 0h1M4 30.5h7m2 0h2m1 0h1m1 0h2m4 0h2m1 0h2m1 0h1m1 0h1m1 0h3M4 31.5h1m5 0h1m1 0h1m2 0h1m2 0h3m1 0h3m2 0h2m3 0h2m2 0h1M4 32.5h1m1 0h3m1 0h1m1 0h2m3 0h1m5 0h1m4 0h5m2 0h1M4 33.5h1m1 0h3m1 0h1m4 0h2m1 0h1m3 0h3m3 0h1m3 0h2M4 34.5h1m1 0h3m1 0h1m1 0h1m4 0h3m2 0h1m1 0h4m1 0h1m1 0h4m1 0h1M4 35.5h1m5 0h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m2 0h3m1 0h1m1 0h1m1 0h1M4 36.5h7m3 0h3m1 0h2m2 0h1m4 0h2m1 0h4m1 0h2"/></svg><text x="352" y="270" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">포스터 한 장</text><text x="352" y="292" text-anchor="middle" fill="#fff" fill-opacity=".9" font-size="12.5" font-weight="700">peakpic.app/go/soma17</text><text x="352" y="308" text-anchor="middle" fill="#fff" fill-opacity=".75" font-size="11" font-weight="600">찍으면 바로 입장</text><ellipse cx="130.0" cy="280.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-3.14s"><path d="M117.0 276.0 V252.0 Q117.0 239.0 130.0 239.0 Q143.0 239.0 143.0 252.0 V276.0 Q130.0 282.0 117.0 276.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="130.0" cy="229.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="202.0" cy="304.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-0.47s"><path d="M189.0 300.0 V276.0 Q189.0 263.0 202.0 263.0 Q215.0 263.0 215.0 276.0 V300.0 Q202.0 306.0 189.0 300.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="202.0" cy="253.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g></g></svg></div><p class="bz-k">공간</p><h3>포스터 · X배너 한 장이면 끝</h3><p>자리를 내주지 않고, 주소와 프레임만 등록</p></article>
-    <article class="bz us"><div class="bz-ill iso"><svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="방문객이 줄 없이 각자 폰으로 동시에 찍는 모습"><defs><linearGradient id="i21bw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3d1cd"/></linearGradient><radialGradient id="i21bwh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc7"/></radialGradient><linearGradient id="i21bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c7c3"/><stop offset="1" stop-color="#8f8c87"/></linearGradient><radialGradient id="i21bgh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#d6d4d0"/><stop offset="1" stop-color="#8f8c87"/></radialGradient><linearGradient id="i21bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b5b5b"/><stop offset="1" stop-color="#1f1f1f"/></linearGradient><radialGradient id="i21bdh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#1f1f1f"/></radialGradient><linearGradient id="i21bbt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset="1" stop-color="#3c3c3c"/></linearGradient><linearGradient id="i21bbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#262626"/></linearGradient><linearGradient id="i21bbr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#171717"/></linearGradient><filter id="i21bsh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g transform="matrix(1.300,0,0,1.300,-78.0,-62.2)"><polygon points="260.0,-582.0 1900.0,238.0 260.0,1058.0 -1380.0,238.0" fill="#f2f0ec"/><g stroke="#e7e4df" stroke-width="1"><line x1="260.0" y1="-582.0" x2="-1380.0" y2="238.0"/><line x1="300.0" y1="-562.0" x2="-1340.0" y2="258.0"/><line x1="340.0" y1="-542.0" x2="-1300.0" y2="278.0"/><line x1="380.0" y1="-522.0" x2="-1260.0" y2="298.0"/><line x1="420.0" y1="-502.0" x2="-1220.0" y2="318.0"/><line x1="460.0" y1="-482.0" x2="-1180.0" y2="338.0"/><line x1="500.0" y1="-462.0" x2="-1140.0" y2="358.0"/><line x1="540.0" y1="-442.0" x2="-1100.0" y2="378.0"/><line x1="580.0" y1="-422.0" x2="-1060.0" y2="398.0"/><line x1="620.0" y1="-402.0" x2="-1020.0" y2="418.0"/><line x1="660.0" y1="-382.0" x2="-980.0" y2="438.0"/><line x1="700.0" y1="-362.0" x2="-940.0" y2="458.0"/><line x1="740.0" y1="-342.0" x2="-900.0" y2="478.0"/><line x1="780.0" y1="-322.0" x2="-860.0" y2="498.0"/><line x1="820.0" y1="-302.0" x2="-820.0" y2="518.0"/><line x1="860.0" y1="-282.0" x2="-780.0" y2="538.0"/><line x1="900.0" y1="-262.0" x2="-740.0" y2="558.0"/><line x1="940.0" y1="-242.0" x2="-700.0" y2="578.0"/><line x1="980.0" y1="-222.0" x2="-660.0" y2="598.0"/><line x1="1020.0" y1="-202.0" x2="-620.0" y2="618.0"/><line x1="1060.0" y1="-182.0" x2="-580.0" y2="638.0"/><line x1="1100.0" y1="-162.0" x2="-540.0" y2="658.0"/><line x1="1140.0" y1="-142.0" x2="-500.0" y2="678.0"/><line x1="1180.0" y1="-122.0" x2="-460.0" y2="698.0"/><line x1="1220.0" y1="-102.0" x2="-420.0" y2="718.0"/><line x1="1260.0" y1="-82.0" x2="-380.0" y2="738.0"/><line x1="1300.0" y1="-62.0" x2="-340.0" y2="758.0"/><line x1="1340.0" y1="-42.0" x2="-300.0" y2="778.0"/><line x1="1380.0" y1="-22.0" x2="-260.0" y2="798.0"/><line x1="1420.0" y1="-2.0" x2="-220.0" y2="818.0"/><line x1="1460.0" y1="18.0" x2="-180.0" y2="838.0"/><line x1="1500.0" y1="38.0" x2="-140.0" y2="858.0"/><line x1="1540.0" y1="58.0" x2="-100.0" y2="878.0"/><line x1="1580.0" y1="78.0" x2="-60.0" y2="898.0"/><line x1="1620.0" y1="98.0" x2="-20.0" y2="918.0"/><line x1="1660.0" y1="118.0" x2="20.0" y2="938.0"/><line x1="1700.0" y1="138.0" x2="60.0" y2="958.0"/><line x1="1740.0" y1="158.0" x2="100.0" y2="978.0"/><line x1="1780.0" y1="178.0" x2="140.0" y2="998.0"/><line x1="1820.0" y1="198.0" x2="180.0" y2="1018.0"/><line x1="1860.0" y1="218.0" x2="220.0" y2="1038.0"/><line x1="1900.0" y1="238.0" x2="260.0" y2="1058.0"/><line x1="260.0" y1="-582.0" x2="1900.0" y2="238.0"/><line x1="220.0" y1="-562.0" x2="1860.0" y2="258.0"/><line x1="180.0" y1="-542.0" x2="1820.0" y2="278.0"/><line x1="140.0" y1="-522.0" x2="1780.0" y2="298.0"/><line x1="100.0" y1="-502.0" x2="1740.0" y2="318.0"/><line x1="60.0" y1="-482.0" x2="1700.0" y2="338.0"/><line x1="20.0" y1="-462.0" x2="1660.0" y2="358.0"/><line x1="-20.0" y1="-442.0" x2="1620.0" y2="378.0"/><line x1="-60.0" y1="-422.0" x2="1580.0" y2="398.0"/><line x1="-100.0" y1="-402.0" x2="1540.0" y2="418.0"/><line x1="-140.0" y1="-382.0" x2="1500.0" y2="438.0"/><line x1="-180.0" y1="-362.0" x2="1460.0" y2="458.0"/><line x1="-220.0" y1="-342.0" x2="1420.0" y2="478.0"/><line x1="-260.0" y1="-322.0" x2="1380.0" y2="498.0"/><line x1="-300.0" y1="-302.0" x2="1340.0" y2="518.0"/><line x1="-340.0" y1="-282.0" x2="1300.0" y2="538.0"/><line x1="-380.0" y1="-262.0" x2="1260.0" y2="558.0"/><line x1="-420.0" y1="-242.0" x2="1220.0" y2="578.0"/><line x1="-460.0" y1="-222.0" x2="1180.0" y2="598.0"/><line x1="-500.0" y1="-202.0" x2="1140.0" y2="618.0"/><line x1="-540.0" y1="-182.0" x2="1100.0" y2="638.0"/><line x1="-580.0" y1="-162.0" x2="1060.0" y2="658.0"/><line x1="-620.0" y1="-142.0" x2="1020.0" y2="678.0"/><line x1="-660.0" y1="-122.0" x2="980.0" y2="698.0"/><line x1="-700.0" y1="-102.0" x2="940.0" y2="718.0"/><line x1="-740.0" y1="-82.0" x2="900.0" y2="738.0"/><line x1="-780.0" y1="-62.0" x2="860.0" y2="758.0"/><line x1="-820.0" y1="-42.0" x2="820.0" y2="778.0"/><line x1="-860.0" y1="-22.0" x2="780.0" y2="798.0"/><line x1="-900.0" y1="-2.0" x2="740.0" y2="818.0"/><line x1="-940.0" y1="18.0" x2="700.0" y2="838.0"/><line x1="-980.0" y1="38.0" x2="660.0" y2="858.0"/><line x1="-1020.0" y1="58.0" x2="620.0" y2="878.0"/><line x1="-1060.0" y1="78.0" x2="580.0" y2="898.0"/><line x1="-1100.0" y1="98.0" x2="540.0" y2="918.0"/><line x1="-1140.0" y1="118.0" x2="500.0" y2="938.0"/><line x1="-1180.0" y1="138.0" x2="460.0" y2="958.0"/><line x1="-1220.0" y1="158.0" x2="420.0" y2="978.0"/><line x1="-1260.0" y1="178.0" x2="380.0" y2="998.0"/><line x1="-1300.0" y1="198.0" x2="340.0" y2="1018.0"/><line x1="-1340.0" y1="218.0" x2="300.0" y2="1038.0"/><line x1="-1380.0" y1="238.0" x2="260.0" y2="1058.0"/></g><ellipse cx="250.0" cy="154.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.06s"><path d="M238.3 150.3 V128.7 Q238.3 117.0 250.0 117.0 Q261.7 117.0 261.7 128.7 V150.3 Q250.0 155.7 238.3 150.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="250.0" cy="108.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 258.1 115.2)"><rect x="258.1" y="107.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="257.0" y="106.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="258.6" y="108.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.91s"/></g></g><ellipse cx="310.0" cy="174.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.12s"><path d="M298.3 170.3 V148.7 Q298.3 137.0 310.0 137.0 Q321.7 137.0 321.7 148.7 V170.3 Q310.0 175.7 298.3 170.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="310.0" cy="128.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 318.1 135.2)"><rect x="318.1" y="127.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="317.0" y="126.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="318.6" y="128.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.33s"/></g></g><ellipse cx="200.0" cy="189.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.10s"><path d="M188.3 185.3 V163.7 Q188.3 152.0 200.0 152.0 Q211.7 152.0 211.7 163.7 V185.3 Q200.0 190.7 188.3 185.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="200.0" cy="143.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 208.1 150.2)"><rect x="208.1" y="142.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="207.0" y="141.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="208.6" y="143.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.99s"/></g></g><ellipse cx="366.0" cy="206.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.98s"><path d="M354.3 202.3 V180.7 Q354.3 169.0 366.0 169.0 Q377.7 169.0 377.7 180.7 V202.3 Q366.0 207.7 354.3 202.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="366.0" cy="160.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 374.1 167.2)"><rect x="374.1" y="159.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="373.0" y="158.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="374.6" y="160.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.95s"/></g></g><ellipse cx="268.0" cy="215.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.96s"><path d="M256.3 211.3 V189.7 Q256.3 178.0 268.0 178.0 Q279.7 178.0 279.7 189.7 V211.3 Q268.0 216.7 256.3 211.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="268.0" cy="169.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 276.1 176.2)"><rect x="276.1" y="168.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="275.0" y="167.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="276.6" y="169.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.41s"/></g></g><ellipse cx="124.0" cy="221.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.94s"><path d="M112.3 217.3 V195.7 Q112.3 184.0 124.0 184.0 Q135.7 184.0 135.7 195.7 V217.3 Q124.0 222.7 112.3 217.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="124.0" cy="175.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 132.1 182.2)"><rect x="132.1" y="174.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="131.0" y="173.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="132.6" y="175.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.07s"/></g></g><ellipse cx="416.0" cy="241.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.04s"><path d="M404.3 237.3 V215.7 Q404.3 204.0 416.0 204.0 Q427.7 204.0 427.7 215.7 V237.3 Q416.0 242.7 404.3 237.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="416.0" cy="195.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 424.1 202.2)"><rect x="424.1" y="194.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="423.0" y="193.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="424.6" y="195.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.37s"/></g></g><ellipse cx="192.0" cy="245.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.00s"><path d="M180.3 241.3 V219.7 Q180.3 208.0 192.0 208.0 Q203.7 208.0 203.7 219.7 V241.3 Q192.0 246.7 180.3 241.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="192.0" cy="199.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 200.1 206.2)"><rect x="200.1" y="198.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="199.0" y="197.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="200.6" y="199.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.49s"/></g></g><ellipse cx="320.0" cy="249.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.02s"><path d="M308.3 245.3 V223.7 Q308.3 212.0 320.0 212.0 Q331.7 212.0 331.7 223.7 V245.3 Q320.0 250.7 308.3 245.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="320.0" cy="203.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 328.1 210.2)"><rect x="328.1" y="202.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="327.0" y="201.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="328.6" y="203.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.03s"/></g></g><ellipse cx="108.0" cy="265.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-1.98s"><path d="M96.3 261.3 V239.7 Q96.3 228.0 108.0 228.0 Q119.7 228.0 119.7 239.7 V261.3 Q108.0 266.7 96.3 261.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="108.0" cy="219.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 116.1 226.2)"><rect x="116.1" y="218.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="115.0" y="217.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="116.6" y="219.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.15s"/></g></g><ellipse cx="242.0" cy="278.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.06s"><path d="M230.3 274.3 V252.7 Q230.3 241.0 242.0 241.0 Q253.7 241.0 253.7 252.7 V274.3 Q242.0 279.7 230.3 274.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="242.0" cy="232.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 250.1 239.2)"><rect x="250.1" y="231.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="249.0" y="230.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="250.6" y="232.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.11s"/></g></g><ellipse cx="370.0" cy="284.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.08s"><path d="M358.3 280.3 V258.7 Q358.3 247.0 370.0 247.0 Q381.7 247.0 381.7 258.7 V280.3 Q370.0 285.7 358.3 280.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="370.0" cy="238.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 378.1 245.2)"><rect x="378.1" y="237.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="377.0" y="236.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="378.6" y="238.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.45s"/></g></g><ellipse cx="164.0" cy="297.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.04s"><path d="M152.3 293.3 V271.7 Q152.3 260.0 164.0 260.0 Q175.7 260.0 175.7 271.7 V293.3 Q164.0 298.7 152.3 293.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="164.0" cy="251.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 172.1 258.2)"><rect x="172.1" y="250.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="171.0" y="249.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="172.6" y="251.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.57s"/></g></g><ellipse cx="286.0" cy="312.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.92s"><path d="M274.3 308.3 V286.7 Q274.3 275.0 286.0 275.0 Q297.7 275.0 297.7 286.7 V308.3 Q286.0 313.7 274.3 308.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="286.0" cy="266.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 294.1 273.2)"><rect x="294.1" y="265.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="293.0" y="264.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="294.6" y="266.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.53s"/></g></g></g></svg></div><p class="bz-k">순환</p><h3>각자 폰으로, 동시에</h3><p>줄 없이 인원 · 시간 제한 없음, 현장 인력 없음</p></article>
-    <article class="bz us"><div class="bz-ill"><svg viewBox="0 0 480 300" aria-hidden="true"><text x="14" y="40" fill="#6f6f6f" font-size="20" font-family="inherit" font-weight="800">축제 나흘</text><text x="14" y="88" fill="#1a1a1a" font-size="19" font-weight="700">포토부스 렌탈</text><rect x="14" y="100" width="380" height="44" rx="8" fill="#e4e4e4"/><rect x="14" y="100" width="152" height="44" rx="8" fill="#bdbdbd"/><text x="384" y="130" text-anchor="end" fill="#555" font-size="20" font-family="inherit" font-weight="800">160~400만 원</text><text x="14" y="196" fill="#1a1a1a" font-size="19" font-weight="700">Peakpic 축제형</text><rect x="14" y="208" width="76" height="44" rx="8" fill="#f4511e"/><text x="102" y="238" fill="#f4511e" font-size="24" font-family="inherit" font-weight="800">80만 원</text><text x="14" y="284" fill="#a0a0a0" font-size="16" font-weight="500">설치 · 철거 · 스태프 · 인화지 없음</text></svg></div><p class="bz-k">가격</p><h3>축제 나흘 80만 원</h3><p>매장 1년 369,000원 (월 환산 약 3만 원)</p></article>
+    <article class="bz us"><div class="bz-ill iso"><svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="손님들 옆에 포스터 한 장(QR, 예시 peakpic.app/go/soma17)만 세워 둔 모습"><defs><linearGradient id="i21aw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3d1cd"/></linearGradient><radialGradient id="i21awh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc7"/></radialGradient><linearGradient id="i21ag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c7c3"/><stop offset="1" stop-color="#8f8c87"/></linearGradient><radialGradient id="i21agh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#d6d4d0"/><stop offset="1" stop-color="#8f8c87"/></radialGradient><linearGradient id="i21ad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b5b5b"/><stop offset="1" stop-color="#1f1f1f"/></linearGradient><radialGradient id="i21adh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#1f1f1f"/></radialGradient><linearGradient id="i21abt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset="1" stop-color="#3c3c3c"/></linearGradient><linearGradient id="i21abl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#262626"/></linearGradient><linearGradient id="i21abr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#171717"/></linearGradient><filter id="i21ash" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g transform="matrix(1.300,0,0,1.300,-78.0,-53.7)"><polygon points="260.0,-582.0 1900.0,238.0 260.0,1058.0 -1380.0,238.0" fill="#f2f0ec"/><g stroke="#e7e4df" stroke-width="1"><line x1="260.0" y1="-582.0" x2="-1380.0" y2="238.0"/><line x1="300.0" y1="-562.0" x2="-1340.0" y2="258.0"/><line x1="340.0" y1="-542.0" x2="-1300.0" y2="278.0"/><line x1="380.0" y1="-522.0" x2="-1260.0" y2="298.0"/><line x1="420.0" y1="-502.0" x2="-1220.0" y2="318.0"/><line x1="460.0" y1="-482.0" x2="-1180.0" y2="338.0"/><line x1="500.0" y1="-462.0" x2="-1140.0" y2="358.0"/><line x1="540.0" y1="-442.0" x2="-1100.0" y2="378.0"/><line x1="580.0" y1="-422.0" x2="-1060.0" y2="398.0"/><line x1="620.0" y1="-402.0" x2="-1020.0" y2="418.0"/><line x1="660.0" y1="-382.0" x2="-980.0" y2="438.0"/><line x1="700.0" y1="-362.0" x2="-940.0" y2="458.0"/><line x1="740.0" y1="-342.0" x2="-900.0" y2="478.0"/><line x1="780.0" y1="-322.0" x2="-860.0" y2="498.0"/><line x1="820.0" y1="-302.0" x2="-820.0" y2="518.0"/><line x1="860.0" y1="-282.0" x2="-780.0" y2="538.0"/><line x1="900.0" y1="-262.0" x2="-740.0" y2="558.0"/><line x1="940.0" y1="-242.0" x2="-700.0" y2="578.0"/><line x1="980.0" y1="-222.0" x2="-660.0" y2="598.0"/><line x1="1020.0" y1="-202.0" x2="-620.0" y2="618.0"/><line x1="1060.0" y1="-182.0" x2="-580.0" y2="638.0"/><line x1="1100.0" y1="-162.0" x2="-540.0" y2="658.0"/><line x1="1140.0" y1="-142.0" x2="-500.0" y2="678.0"/><line x1="1180.0" y1="-122.0" x2="-460.0" y2="698.0"/><line x1="1220.0" y1="-102.0" x2="-420.0" y2="718.0"/><line x1="1260.0" y1="-82.0" x2="-380.0" y2="738.0"/><line x1="1300.0" y1="-62.0" x2="-340.0" y2="758.0"/><line x1="1340.0" y1="-42.0" x2="-300.0" y2="778.0"/><line x1="1380.0" y1="-22.0" x2="-260.0" y2="798.0"/><line x1="1420.0" y1="-2.0" x2="-220.0" y2="818.0"/><line x1="1460.0" y1="18.0" x2="-180.0" y2="838.0"/><line x1="1500.0" y1="38.0" x2="-140.0" y2="858.0"/><line x1="1540.0" y1="58.0" x2="-100.0" y2="878.0"/><line x1="1580.0" y1="78.0" x2="-60.0" y2="898.0"/><line x1="1620.0" y1="98.0" x2="-20.0" y2="918.0"/><line x1="1660.0" y1="118.0" x2="20.0" y2="938.0"/><line x1="1700.0" y1="138.0" x2="60.0" y2="958.0"/><line x1="1740.0" y1="158.0" x2="100.0" y2="978.0"/><line x1="1780.0" y1="178.0" x2="140.0" y2="998.0"/><line x1="1820.0" y1="198.0" x2="180.0" y2="1018.0"/><line x1="1860.0" y1="218.0" x2="220.0" y2="1038.0"/><line x1="1900.0" y1="238.0" x2="260.0" y2="1058.0"/><line x1="260.0" y1="-582.0" x2="1900.0" y2="238.0"/><line x1="220.0" y1="-562.0" x2="1860.0" y2="258.0"/><line x1="180.0" y1="-542.0" x2="1820.0" y2="278.0"/><line x1="140.0" y1="-522.0" x2="1780.0" y2="298.0"/><line x1="100.0" y1="-502.0" x2="1740.0" y2="318.0"/><line x1="60.0" y1="-482.0" x2="1700.0" y2="338.0"/><line x1="20.0" y1="-462.0" x2="1660.0" y2="358.0"/><line x1="-20.0" y1="-442.0" x2="1620.0" y2="378.0"/><line x1="-60.0" y1="-422.0" x2="1580.0" y2="398.0"/><line x1="-100.0" y1="-402.0" x2="1540.0" y2="418.0"/><line x1="-140.0" y1="-382.0" x2="1500.0" y2="438.0"/><line x1="-180.0" y1="-362.0" x2="1460.0" y2="458.0"/><line x1="-220.0" y1="-342.0" x2="1420.0" y2="478.0"/><line x1="-260.0" y1="-322.0" x2="1380.0" y2="498.0"/><line x1="-300.0" y1="-302.0" x2="1340.0" y2="518.0"/><line x1="-340.0" y1="-282.0" x2="1300.0" y2="538.0"/><line x1="-380.0" y1="-262.0" x2="1260.0" y2="558.0"/><line x1="-420.0" y1="-242.0" x2="1220.0" y2="578.0"/><line x1="-460.0" y1="-222.0" x2="1180.0" y2="598.0"/><line x1="-500.0" y1="-202.0" x2="1140.0" y2="618.0"/><line x1="-540.0" y1="-182.0" x2="1100.0" y2="638.0"/><line x1="-580.0" y1="-162.0" x2="1060.0" y2="658.0"/><line x1="-620.0" y1="-142.0" x2="1020.0" y2="678.0"/><line x1="-660.0" y1="-122.0" x2="980.0" y2="698.0"/><line x1="-700.0" y1="-102.0" x2="940.0" y2="718.0"/><line x1="-740.0" y1="-82.0" x2="900.0" y2="738.0"/><line x1="-780.0" y1="-62.0" x2="860.0" y2="758.0"/><line x1="-820.0" y1="-42.0" x2="820.0" y2="778.0"/><line x1="-860.0" y1="-22.0" x2="780.0" y2="798.0"/><line x1="-900.0" y1="-2.0" x2="740.0" y2="818.0"/><line x1="-940.0" y1="18.0" x2="700.0" y2="838.0"/><line x1="-980.0" y1="38.0" x2="660.0" y2="858.0"/><line x1="-1020.0" y1="58.0" x2="620.0" y2="878.0"/><line x1="-1060.0" y1="78.0" x2="580.0" y2="898.0"/><line x1="-1100.0" y1="98.0" x2="540.0" y2="918.0"/><line x1="-1140.0" y1="118.0" x2="500.0" y2="938.0"/><line x1="-1180.0" y1="138.0" x2="460.0" y2="958.0"/><line x1="-1220.0" y1="158.0" x2="420.0" y2="978.0"/><line x1="-1260.0" y1="178.0" x2="380.0" y2="998.0"/><line x1="-1300.0" y1="198.0" x2="340.0" y2="1018.0"/><line x1="-1340.0" y1="218.0" x2="300.0" y2="1038.0"/><line x1="-1380.0" y1="238.0" x2="260.0" y2="1058.0"/></g><ellipse cx="242.0" cy="168.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-2.61s"><path d="M229.0 164.0 V140.0 Q229.0 127.0 242.0 127.0 Q255.0 127.0 255.0 140.0 V164.0 Q242.0 170.0 229.0 164.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="242.0" cy="117.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="166.0" cy="192.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.02s"><path d="M153.0 188.0 V164.0 Q153.0 151.0 166.0 151.0 Q179.0 151.0 179.0 164.0 V188.0 Q166.0 194.0 153.0 188.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="166.0" cy="141.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="242.0" cy="206.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.00s"><path d="M229.0 202.0 V178.0 Q229.0 165.0 242.0 165.0 Q255.0 165.0 255.0 178.0 V202.0 Q242.0 208.0 229.0 202.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="242.0" cy="155.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="138.0" cy="244.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-1.55s"><path d="M125.0 240.0 V216.0 Q125.0 203.0 138.0 203.0 Q151.0 203.0 151.0 216.0 V240.0 Q138.0 246.0 125.0 240.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="138.0" cy="193.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="220.0" cy="249.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-2.08s"><path d="M207.0 245.0 V221.0 Q207.0 208.0 220.0 208.0 Q233.0 208.0 233.0 221.0 V245.0 Q220.0 251.0 207.0 245.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="220.0" cy="198.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="352" cy="334" rx="87" ry="14" fill="#000" fill-opacity=".18" filter="url(#i21ash)"/><path d="M306 328 L318 314 H386 L398 328 Z" fill="#cfccc7"/><polygon points="431.0,90.0 443.0,96.0 443.0,322.0 431.0,316.0" fill="#b83a12"/><rect x="273" y="84" width="158" height="232" rx="12" fill="#f4511e"/><rect x="283" y="94" width="138" height="138" rx="7" fill="#fff"/><svg x="286" y="97" width="132" height="132" viewBox="0 0 41 41" shape-rendering="crispEdges"><path fill="#ffffff" d="M0 0h41v41H0z"/><path stroke="#000000" d="M4 4.5h7m1 0h1m6 0h1m1 0h2m3 0h3m1 0h7M4 5.5h1m5 0h1m2 0h1m1 0h2m1 0h1m2 0h2m4 0h1m2 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m3 0h2m1 0h1m4 0h1m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h4m8 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m2 0h4m1 0h1m1 0h2m1 0h2m1 0h1m3 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m3 0h1m1 0h1m1 0h2m2 0h3m5 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M13 11.5h6m1 0h2m1 0h4m1 0h1M6 12.5h1m1 0h3m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m2 0h1M4 13.5h1m1 0h2m3 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h2M5 14.5h1m1 0h4m3 0h3m1 0h2m4 0h1m1 0h1m5 0h1m1 0h3M5 15.5h3m3 0h1m4 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m4 0h1M5 16.5h1m1 0h1m1 0h2m2 0h1m2 0h2m1 0h1m2 0h3m1 0h5m1 0h2m2 0h1M7 17.5h3m1 0h1m1 0h1m4 0h3m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h2M5 18.5h2m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m1 0h2m1 0h1m3 0h3m1 0h4M5 19.5h5m3 0h2m1 0h1m2 0h2m1 0h1m2 0h3m2 0h1m2 0h1M6 20.5h6m5 0h1m1 0h1m1 0h2m2 0h3m1 0h2m2 0h1m1 0h1M4 21.5h3m7 0h2m2 0h3m2 0h2m4 0h2m2 0h4M4 22.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h1m2 0h5m3 0h1m1 0h1m2 0h3M4 23.5h1m1 0h3m2 0h3m3 0h2m4 0h3m3 0h2m1 0h1M4 24.5h2m2 0h1m1 0h4m2 0h1m3 0h2m2 0h2m3 0h1m3 0h1m1 0h1M9 25.5h1m1 0h1m1 0h2m3 0h2m3 0h1m3 0h1m1 0h1m6 0h1M4 26.5h1m1 0h2m2 0h2m1 0h3m1 0h1m2 0h1m2 0h1m1 0h1m4 0h7M5 27.5h1m2 0h1m2 0h1m1 0h3m2 0h2m3 0h1m1 0h3m1 0h1m1 0h1M4 28.5h1m1 0h1m1 0h3m3 0h2m1 0h3m2 0h2m1 0h1m2 0h5m3 0h1M12 29.5h3m3 0h1m2 0h4m2 0h2m3 0h2m2 0h1M4 30.5h7m2 0h2m1 0h1m1 0h2m4 0h2m1 0h2m1 0h1m1 0h1m1 0h3M4 31.5h1m5 0h1m1 0h1m2 0h1m2 0h3m1 0h3m2 0h2m3 0h2m2 0h1M4 32.5h1m1 0h3m1 0h1m1 0h2m3 0h1m5 0h1m4 0h5m2 0h1M4 33.5h1m1 0h3m1 0h1m4 0h2m1 0h1m3 0h3m3 0h1m3 0h2M4 34.5h1m1 0h3m1 0h1m1 0h1m4 0h3m2 0h1m1 0h4m1 0h1m1 0h4m1 0h1M4 35.5h1m5 0h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h1m2 0h3m1 0h1m1 0h1m1 0h1M4 36.5h7m3 0h3m1 0h2m2 0h1m4 0h2m1 0h4m1 0h2"/></svg><text x="352" y="270" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">포스터 한 장</text><text x="352" y="292" text-anchor="middle" fill="#fff" fill-opacity=".9" font-size="12.5" font-weight="700">peakpic.app/go/soma17</text><text x="352" y="308" text-anchor="middle" fill="#fff" fill-opacity=".75" font-size="11" font-weight="600">찍으면 바로 입장</text><ellipse cx="130.0" cy="280.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-3.14s"><path d="M117.0 276.0 V252.0 Q117.0 239.0 130.0 239.0 Q143.0 239.0 143.0 252.0 V276.0 Q130.0 282.0 117.0 276.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="130.0" cy="229.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g><ellipse cx="202.0" cy="304.0" rx="15.0" ry="6.5" fill="#000" fill-opacity=".16" filter="url(#i21ash)"/><g class="pw" style="animation-delay:-0.47s"><path d="M189.0 300.0 V276.0 Q189.0 263.0 202.0 263.0 Q215.0 263.0 215.0 276.0 V300.0 Q202.0 306.0 189.0 300.0 Z" fill="url(#i21aw)" stroke="#c8c5c0" stroke-width="1"/><circle cx="202.0" cy="253.0" r="11.0" fill="url(#i21awh)" stroke="#c8c5c0" stroke-width="1"/></g></g></svg></div><p class="bz-k">공간</p><h3>포스터 · X배너 한 장이면 끝</h3><p>자리를 내주지 않고, 주소와 프레임만 등록</p></article>
+    <article class="bz us"><div class="bz-ill iso"><svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="방문객이 줄 없이 각자 폰으로 동시에 찍는 모습"><defs><linearGradient id="i21bw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3d1cd"/></linearGradient><radialGradient id="i21bwh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfccc7"/></radialGradient><linearGradient id="i21bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c7c3"/><stop offset="1" stop-color="#8f8c87"/></linearGradient><radialGradient id="i21bgh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#d6d4d0"/><stop offset="1" stop-color="#8f8c87"/></radialGradient><linearGradient id="i21bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b5b5b"/><stop offset="1" stop-color="#1f1f1f"/></linearGradient><radialGradient id="i21bdh" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#1f1f1f"/></radialGradient><linearGradient id="i21bbt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset="1" stop-color="#3c3c3c"/></linearGradient><linearGradient id="i21bbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#262626"/></linearGradient><linearGradient id="i21bbr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#171717"/></linearGradient><filter id="i21bsh" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g transform="matrix(1.300,0,0,1.300,-78.0,-62.2)"><polygon points="260.0,-582.0 1900.0,238.0 260.0,1058.0 -1380.0,238.0" fill="#f2f0ec"/><g stroke="#e7e4df" stroke-width="1"><line x1="260.0" y1="-582.0" x2="-1380.0" y2="238.0"/><line x1="300.0" y1="-562.0" x2="-1340.0" y2="258.0"/><line x1="340.0" y1="-542.0" x2="-1300.0" y2="278.0"/><line x1="380.0" y1="-522.0" x2="-1260.0" y2="298.0"/><line x1="420.0" y1="-502.0" x2="-1220.0" y2="318.0"/><line x1="460.0" y1="-482.0" x2="-1180.0" y2="338.0"/><line x1="500.0" y1="-462.0" x2="-1140.0" y2="358.0"/><line x1="540.0" y1="-442.0" x2="-1100.0" y2="378.0"/><line x1="580.0" y1="-422.0" x2="-1060.0" y2="398.0"/><line x1="620.0" y1="-402.0" x2="-1020.0" y2="418.0"/><line x1="660.0" y1="-382.0" x2="-980.0" y2="438.0"/><line x1="700.0" y1="-362.0" x2="-940.0" y2="458.0"/><line x1="740.0" y1="-342.0" x2="-900.0" y2="478.0"/><line x1="780.0" y1="-322.0" x2="-860.0" y2="498.0"/><line x1="820.0" y1="-302.0" x2="-820.0" y2="518.0"/><line x1="860.0" y1="-282.0" x2="-780.0" y2="538.0"/><line x1="900.0" y1="-262.0" x2="-740.0" y2="558.0"/><line x1="940.0" y1="-242.0" x2="-700.0" y2="578.0"/><line x1="980.0" y1="-222.0" x2="-660.0" y2="598.0"/><line x1="1020.0" y1="-202.0" x2="-620.0" y2="618.0"/><line x1="1060.0" y1="-182.0" x2="-580.0" y2="638.0"/><line x1="1100.0" y1="-162.0" x2="-540.0" y2="658.0"/><line x1="1140.0" y1="-142.0" x2="-500.0" y2="678.0"/><line x1="1180.0" y1="-122.0" x2="-460.0" y2="698.0"/><line x1="1220.0" y1="-102.0" x2="-420.0" y2="718.0"/><line x1="1260.0" y1="-82.0" x2="-380.0" y2="738.0"/><line x1="1300.0" y1="-62.0" x2="-340.0" y2="758.0"/><line x1="1340.0" y1="-42.0" x2="-300.0" y2="778.0"/><line x1="1380.0" y1="-22.0" x2="-260.0" y2="798.0"/><line x1="1420.0" y1="-2.0" x2="-220.0" y2="818.0"/><line x1="1460.0" y1="18.0" x2="-180.0" y2="838.0"/><line x1="1500.0" y1="38.0" x2="-140.0" y2="858.0"/><line x1="1540.0" y1="58.0" x2="-100.0" y2="878.0"/><line x1="1580.0" y1="78.0" x2="-60.0" y2="898.0"/><line x1="1620.0" y1="98.0" x2="-20.0" y2="918.0"/><line x1="1660.0" y1="118.0" x2="20.0" y2="938.0"/><line x1="1700.0" y1="138.0" x2="60.0" y2="958.0"/><line x1="1740.0" y1="158.0" x2="100.0" y2="978.0"/><line x1="1780.0" y1="178.0" x2="140.0" y2="998.0"/><line x1="1820.0" y1="198.0" x2="180.0" y2="1018.0"/><line x1="1860.0" y1="218.0" x2="220.0" y2="1038.0"/><line x1="1900.0" y1="238.0" x2="260.0" y2="1058.0"/><line x1="260.0" y1="-582.0" x2="1900.0" y2="238.0"/><line x1="220.0" y1="-562.0" x2="1860.0" y2="258.0"/><line x1="180.0" y1="-542.0" x2="1820.0" y2="278.0"/><line x1="140.0" y1="-522.0" x2="1780.0" y2="298.0"/><line x1="100.0" y1="-502.0" x2="1740.0" y2="318.0"/><line x1="60.0" y1="-482.0" x2="1700.0" y2="338.0"/><line x1="20.0" y1="-462.0" x2="1660.0" y2="358.0"/><line x1="-20.0" y1="-442.0" x2="1620.0" y2="378.0"/><line x1="-60.0" y1="-422.0" x2="1580.0" y2="398.0"/><line x1="-100.0" y1="-402.0" x2="1540.0" y2="418.0"/><line x1="-140.0" y1="-382.0" x2="1500.0" y2="438.0"/><line x1="-180.0" y1="-362.0" x2="1460.0" y2="458.0"/><line x1="-220.0" y1="-342.0" x2="1420.0" y2="478.0"/><line x1="-260.0" y1="-322.0" x2="1380.0" y2="498.0"/><line x1="-300.0" y1="-302.0" x2="1340.0" y2="518.0"/><line x1="-340.0" y1="-282.0" x2="1300.0" y2="538.0"/><line x1="-380.0" y1="-262.0" x2="1260.0" y2="558.0"/><line x1="-420.0" y1="-242.0" x2="1220.0" y2="578.0"/><line x1="-460.0" y1="-222.0" x2="1180.0" y2="598.0"/><line x1="-500.0" y1="-202.0" x2="1140.0" y2="618.0"/><line x1="-540.0" y1="-182.0" x2="1100.0" y2="638.0"/><line x1="-580.0" y1="-162.0" x2="1060.0" y2="658.0"/><line x1="-620.0" y1="-142.0" x2="1020.0" y2="678.0"/><line x1="-660.0" y1="-122.0" x2="980.0" y2="698.0"/><line x1="-700.0" y1="-102.0" x2="940.0" y2="718.0"/><line x1="-740.0" y1="-82.0" x2="900.0" y2="738.0"/><line x1="-780.0" y1="-62.0" x2="860.0" y2="758.0"/><line x1="-820.0" y1="-42.0" x2="820.0" y2="778.0"/><line x1="-860.0" y1="-22.0" x2="780.0" y2="798.0"/><line x1="-900.0" y1="-2.0" x2="740.0" y2="818.0"/><line x1="-940.0" y1="18.0" x2="700.0" y2="838.0"/><line x1="-980.0" y1="38.0" x2="660.0" y2="858.0"/><line x1="-1020.0" y1="58.0" x2="620.0" y2="878.0"/><line x1="-1060.0" y1="78.0" x2="580.0" y2="898.0"/><line x1="-1100.0" y1="98.0" x2="540.0" y2="918.0"/><line x1="-1140.0" y1="118.0" x2="500.0" y2="938.0"/><line x1="-1180.0" y1="138.0" x2="460.0" y2="958.0"/><line x1="-1220.0" y1="158.0" x2="420.0" y2="978.0"/><line x1="-1260.0" y1="178.0" x2="380.0" y2="998.0"/><line x1="-1300.0" y1="198.0" x2="340.0" y2="1018.0"/><line x1="-1340.0" y1="218.0" x2="300.0" y2="1038.0"/><line x1="-1380.0" y1="238.0" x2="260.0" y2="1058.0"/></g><ellipse cx="250.0" cy="154.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.06s"><path d="M238.3 150.3 V128.7 Q238.3 117.0 250.0 117.0 Q261.7 117.0 261.7 128.7 V150.3 Q250.0 155.7 238.3 150.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="250.0" cy="108.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 258.1 115.2)"><rect x="258.1" y="107.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="257.0" y="106.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="258.6" y="108.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.91s"/></g></g><ellipse cx="310.0" cy="174.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.12s"><path d="M298.3 170.3 V148.7 Q298.3 137.0 310.0 137.0 Q321.7 137.0 321.7 148.7 V170.3 Q310.0 175.7 298.3 170.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="310.0" cy="128.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 318.1 135.2)"><rect x="318.1" y="127.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="317.0" y="126.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="318.6" y="128.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.33s"/></g></g><ellipse cx="200.0" cy="189.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.10s"><path d="M188.3 185.3 V163.7 Q188.3 152.0 200.0 152.0 Q211.7 152.0 211.7 163.7 V185.3 Q200.0 190.7 188.3 185.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="200.0" cy="143.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 208.1 150.2)"><rect x="208.1" y="142.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="207.0" y="141.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="208.6" y="143.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.99s"/></g></g><ellipse cx="366.0" cy="206.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.98s"><path d="M354.3 202.3 V180.7 Q354.3 169.0 366.0 169.0 Q377.7 169.0 377.7 180.7 V202.3 Q366.0 207.7 354.3 202.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="366.0" cy="160.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 374.1 167.2)"><rect x="374.1" y="159.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="373.0" y="158.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="374.6" y="160.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-0.95s"/></g></g><ellipse cx="268.0" cy="215.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.96s"><path d="M256.3 211.3 V189.7 Q256.3 178.0 268.0 178.0 Q279.7 178.0 279.7 189.7 V211.3 Q268.0 216.7 256.3 211.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="268.0" cy="169.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 276.1 176.2)"><rect x="276.1" y="168.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="275.0" y="167.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="276.6" y="169.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.41s"/></g></g><ellipse cx="124.0" cy="221.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.94s"><path d="M112.3 217.3 V195.7 Q112.3 184.0 124.0 184.0 Q135.7 184.0 135.7 195.7 V217.3 Q124.0 222.7 112.3 217.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="124.0" cy="175.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 132.1 182.2)"><rect x="132.1" y="174.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="131.0" y="173.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="132.6" y="175.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.07s"/></g></g><ellipse cx="416.0" cy="241.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.04s"><path d="M404.3 237.3 V215.7 Q404.3 204.0 416.0 204.0 Q427.7 204.0 427.7 215.7 V237.3 Q416.0 242.7 404.3 237.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="416.0" cy="195.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 424.1 202.2)"><rect x="424.1" y="194.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="423.0" y="193.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="424.6" y="195.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.37s"/></g></g><ellipse cx="192.0" cy="245.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.00s"><path d="M180.3 241.3 V219.7 Q180.3 208.0 192.0 208.0 Q203.7 208.0 203.7 219.7 V241.3 Q192.0 246.7 180.3 241.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="192.0" cy="199.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 200.1 206.2)"><rect x="200.1" y="198.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="199.0" y="197.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="200.6" y="199.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.49s"/></g></g><ellipse cx="320.0" cy="249.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-2.02s"><path d="M308.3 245.3 V223.7 Q308.3 212.0 320.0 212.0 Q331.7 212.0 331.7 223.7 V245.3 Q320.0 250.7 308.3 245.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="320.0" cy="203.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 328.1 210.2)"><rect x="328.1" y="202.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="327.0" y="201.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="328.6" y="203.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.03s"/></g></g><ellipse cx="108.0" cy="265.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-1.98s"><path d="M96.3 261.3 V239.7 Q96.3 228.0 108.0 228.0 Q119.7 228.0 119.7 239.7 V261.3 Q108.0 266.7 96.3 261.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="108.0" cy="219.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 116.1 226.2)"><rect x="116.1" y="218.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="115.0" y="217.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="116.6" y="219.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.15s"/></g></g><ellipse cx="242.0" cy="278.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.06s"><path d="M230.3 274.3 V252.7 Q230.3 241.0 242.0 241.0 Q253.7 241.0 253.7 252.7 V274.3 Q242.0 279.7 230.3 274.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="242.0" cy="232.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 250.1 239.2)"><rect x="250.1" y="231.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="249.0" y="230.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="250.6" y="232.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-1.11s"/></g></g><ellipse cx="370.0" cy="284.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.08s"><path d="M358.3 280.3 V258.7 Q358.3 247.0 370.0 247.0 Q381.7 247.0 381.7 258.7 V280.3 Q370.0 285.7 358.3 280.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="370.0" cy="238.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 378.1 245.2)"><rect x="378.1" y="237.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="377.0" y="236.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="378.6" y="238.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.45s"/></g></g><ellipse cx="164.0" cy="297.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-3.04s"><path d="M152.3 293.3 V271.7 Q152.3 260.0 164.0 260.0 Q175.7 260.0 175.7 271.7 V293.3 Q164.0 298.7 152.3 293.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="164.0" cy="251.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 172.1 258.2)"><rect x="172.1" y="250.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="171.0" y="249.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="172.6" y="251.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.57s"/></g></g><ellipse cx="286.0" cy="312.0" rx="13.5" ry="5.9" fill="#000" fill-opacity=".16" filter="url(#i21bsh)"/><g class="pw" style="animation-delay:-0.92s"><path d="M274.3 308.3 V286.7 Q274.3 275.0 286.0 275.0 Q297.7 275.0 297.7 286.7 V308.3 Q286.0 313.7 274.3 308.3 Z" fill="url(#i21bd)" stroke="#1a1a1a" stroke-width="1"/><circle cx="286.0" cy="266.1" r="9.9" fill="url(#i21bdh)" stroke="#1a1a1a" stroke-width="1"/><g transform="rotate(12 294.1 273.2)"><rect x="294.1" y="265.1" width="8.1" height="13.5" rx="1.8" fill="#c43c12"/><rect x="293.0" y="264.2" width="8.1" height="13.5" rx="1.8" fill="#f4511e"/><rect x="294.6" y="266.0" width="4.9" height="8.1" rx="1" fill="#ffd3c2" class="scr" style="animation-delay:-2.53s"/></g></g></g></svg></div><p class="bz-k">순환</p><h3>각자 폰으로, 동시에</h3><p>줄 없이 인원 · 시간 제한 없음, 현장 인력 없음</p></article>
+    <article class="bz us"><div class="bz-ill"><svg viewBox="0 0 480 300" aria-hidden="true"><text x="14" y="40" fill="#6f6f6f" font-size="20" font-family="inherit" font-weight="800">축제 나흘</text><text x="14" y="88" fill="#1a1a1a" font-size="19" font-weight="700">포토부스 렌탈</text><rect x="14" y="100" width="380" height="44" rx="8" fill="#e4e4e4"/><rect x="14" y="100" width="152" height="44" rx="8" fill="#bdbdbd"/><text x="384" y="130" text-anchor="end" fill="#555" font-size="20" font-family="inherit" font-weight="800">160~400만 원</text><text x="14" y="196" fill="#1a1a1a" font-size="19" font-weight="700">Peakpic 축제형</text><rect x="14" y="208" width="76" height="44" rx="8" fill="#f4511e"/><text x="102" y="238" fill="#f4511e" font-size="24" font-family="inherit" font-weight="800">80만 원</text><text x="14" y="284" fill="#a0a0a0" font-size="16" font-weight="500">설치 · 철거 · 스태프 · 인화지 없음</text></svg></div><p class="bz-k">가격</p><h3>축제 나흘 80만 원</h3><p>매장 1년 369,000원 (월 환산 약 3만 원)</p></article>
   </div>
-  <div class="bz-trade"><b>공간을 쓰지 않는 대신</b><span>인화 사진 → 디지털 네컷 · 링크 공유</span><span>QR이 어려운 분 → 간편 모드 · 태블릿 거치형</span><span>부스 감성 → 장소 전용 프레임</span></div>
+  <div class="bz-trade"><b>공간을 쓰지 않는 대신</b><span>인화 사진 → 디지털 네컷 · 링크 공유</span><span>QR이 어려운 분 → 간편 모드 · 태블릿 거치형</span><span>부스 감성 → 장소 전용 프레임</span></div>
 </section>
 <!-- 소마 최종발표에서: service -->
 <section class="slide" data-id="service" data-from="soma" data-part="02 서비스" data-topic="해결책" data-section="02 서비스">
   <header>
     <p class="kicker"><b class="kc">02 서비스</b></p>
-    <h2>구도 · 타이밍 · 포즈, <em>찍히는 사람에게</em></h2>
-    <p class="sub">가지고 있는 폰 두 대만으로 · QR 하나로 연결 · 회원가입 불필요 · Android ↔ iOS 혼용</p>
+    <h2>구도 · 타이밍 · 포즈, <em>찍히는 사람에게</em></h2>
+    <p class="sub">가지고 있는 폰 두 대만으로 · QR 하나로 연결 · 회원가입 불필요 · Android ↔ iOS 혼용</p>
   </header>
   <div class="body cards3">
     <article class="card">
-      <figure class="card-img vid" data-video="svc-mirror" data-label="미러링 실제 촬영"><img src="assets/img/mirror-views.webp" alt="미러링 촬영 장면" style="object-position:0% 50%"><span class="vtag">실제 촬영 · 왼쪽 현장, 오른쪽 찍히는 폰</span></figure>
+      <figure class="card-img vid" data-video="svc-mirror" data-label="미러링 실제 촬영"><img src="assets/img/mirror-views.webp" alt="미러링 촬영 장면" style="object-position:0% 50%"><span class="vtag">실제 촬영 · 왼쪽 현장, 오른쪽 찍히는 폰</span></figure>
       <p class="card-no">01</p>
-      <h3>실시간 미러링 · 원격 제어</h3>
-      <p>상대 폰의 카메라 화면을 내 폰에서 보며 <strong>줌 · 셔터 · 타이머</strong>를 직접 조작</p>
+      <h3>실시간 미러링 · 원격 제어</h3>
+      <p>상대 폰의 카메라 화면을 내 폰에서 보며 <strong>줌 · 셔터 · 타이머</strong>를 직접 조작</p>
     </article>
     <article class="card">
-      <figure class="card-img vid" data-video="svc-pose" data-label="포즈 가이드 실제 화면"><img src="assets/img/pose-screens.webp" alt="포즈 가이드 화면" style="object-position:50% 38%"><span class="vtag">찍는 폰 · 찍히는 폰에 같은 가이드</span></figure>
+      <figure class="card-img vid" data-video="svc-pose" data-label="포즈 가이드 실제 화면"><img src="assets/img/pose-screens.webp" alt="포즈 가이드 화면" style="object-position:50% 38%"><span class="vtag">찍는 폰 · 찍히는 폰에 같은 가이드</span></figure>
       <p class="card-no">02</p>
       <h3>AI 포즈 가이드</h3>
       <p>온디바이스 AI가 장면에 맞는 포즈를 추천하고 <strong>실루엣</strong>으로 겹쳐 표시</p>
@@ -191,8 +189,8 @@
 <section class="slide" data-id="b2c-validation" data-from="soma" data-part="03 국내 성과" data-topic="시장 검증 · 수익" data-section="03 국내 성과">
   <header>
     <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#B2C 시장 검증</span></p>
-    <h2>5개국 출시 · <em>4,370명</em> 설치</h2>
-    <p class="sub">2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 · 12. 7. 기준 4,370명(그래프는 11. 22.까지)</p>
+    <h2>5개국 출시 · <em>4,370명</em> 설치</h2>
+    <p class="sub">2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 · 12. 7. 기준 4,370명(그래프는 11. 22.까지)</p>
   </header>
   <div class="body dl-body">
     <div class="dl-kpis">
@@ -253,7 +251,7 @@
       <circle class="pt" cx="1287.3" cy="433.3" r="6.5"/>
       <circle class="pt" cx="1413.6" cy="344" r="6.5"/>
       <circle class="pt" cx="1540" cy="168.7" r="6.5"/>
-      <text class="cum" x="1548" y="118" text-anchor="end">누적 4,056건</text><text class="cums" x="1548" y="146" text-anchor="end">11/22까지 · 안드로이드 + iOS</text>
+      <text class="cum" x="1548" y="118" text-anchor="end">누적 4,056건</text><text class="cums" x="1548" y="146" text-anchor="end">11/22까지 · 안드로이드 + iOS</text>
       <text class="xl" x="150" y="588" text-anchor="middle">8/31</text>
       <text class="xl" x="276.4" y="588" text-anchor="middle">9/7</text>
       <text class="xl" x="402.7" y="588" text-anchor="middle">9/14</text>
@@ -274,20 +272,21 @@
 <!-- 10 매출 -->
 <section class="slide" data-id="proof" data-part="03 국내 성과" data-topic="매출" data-section="03 국내 성과">
   <header>
-    <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#유료 매출</span><span class="kt">#B2G · B2B · B2C</span></p>
+    <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#유료 매출</span><span class="kt">#B2G · B2B · B2C</span></p>
     <h2>출시 4개월, <em>첫 유료 매출</em></h2>
-    <p class="sub">축제(B2G) · 전시회(B2B) · 앱 구독(B2C) 세 갈래에서 첫 매출 · 전자세금계산서 · 스토어 콘솔 원본 화면 (2026. 12. 7. 기준)</p>
+    <p class="sub">축제(B2G) · 전시회(B2B) · 앱 구독(B2C) 세 갈래에서 첫 매출 · 전자세금계산서 · 스토어 콘솔 원본 화면 (2026. 12. 7. 기준)</p>
   </header>
-  <div class="body gw-proof">
+  <div class="body gw-proof v3">
     <div class="kpis">
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-landmark"/></svg></span><p class="gw-big">30<small>만 원</small></p><p class="gw-cap">고흥유자축제 B2G 세금계산서</p></article>
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-book-open"/></svg></span><p class="gw-big">3<small>개월</small></p><p class="gw-cap">클로버문고 만화전시회 유료 계약</p></article>
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span><p class="gw-big">9<small>건</small></p><p class="gw-cap">Pro 구독 인앱 결제 (수익 US$39)</p></article>
       <article class="gw-box"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-award"/></svg></span><p class="gw-big">3<small>건</small></p><p class="gw-cap">기술특허 출원 + 상표 1건</p></article>
-      <article class="gw-box peach"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-coins"/></svg></span><p class="gw-big">45<small>만 원</small></p><p class="gw-cap">누적 매출 · 2026년 10월 사업자등록</p></article>
+      <article class="gw-box peach"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-coins"/></svg></span><p class="gw-big">45<small>만 원</small></p><p class="gw-cap">누적 매출 (2026. 12. 기준)</p></article>
     </div>
-    <figure class="gw-shot"><img src="assets/img/fr/revenue-proof.jpg" alt="고흥유자축제 전자세금계산서 300,000원, Pro 구독 인앱 결제 9건"><figcaption>B2G 세금계산서 · B2C 인앱 결제</figcaption></figure>
-    <figure class="gw-shot"><img src="assets/img/fr/installs.jpg" alt="Google Play Console 설치 2,740 · App Store Connect 다운로드 1,630"><figcaption>설치 4,370 · 스토어 콘솔</figcaption></figure>
+    <article class="pf"><header><span class="st ok">B2G</span><b>고흥유자축제 세금계산서 <em>300,000원</em></b></header><figure><img src="assets/img/fr/invoice.jpg" alt="고흥유자축제 전자세금계산서 300,000원(등록번호 · 주소 가림)"></figure></article>
+    <article class="pf two"><header><span class="st pend">B2C</span><b>Pro 구독 <em>9건 · US$39</em></b></header><figure><img src="assets/img/fr/pro-proceeds.png" alt="App Store Connect 수익 39달러"></figure><figure><img src="assets/img/fr/pro-iap.png" alt="App Store Connect 인앱 결제 9건"></figure></article>
+    <article class="pf two"><header><span class="st field">설치</span><b>Android 2,740 + iOS 1,630 = <em>4,370</em></b></header><figure><img src="assets/img/fr/play-installs.png" alt="Google Play Console 총 설치 2.74천" style="object-position:0 0"></figure><figure><img src="assets/img/fr/ios-downloads.png" alt="App Store Connect 첫 다운로드 1.63K"></figure></article>
   </div>
 </section>
 
@@ -296,10 +295,10 @@
   <header>
     <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#수행 과정</span><span class="kt">#네컷사진 포토존</span><span class="kt">#고흥유자축제</span></p>
     <h2>고흥유자축제 나흘, <em>네컷 275건</em></h2>
-    <p class="sub">2026 고흥유자축제 · B2G 첫 현장 운영 · 엑스배너 6개 · 부스와 운영 인력 없이 포스터 QR로만</p>
+    <p class="sub">2026 고흥유자축제 · B2G 첫 현장 운영 · 엑스배너 6개 · 부스와 운영 인력 없이 포스터 QR로만</p>
   </header>
   <div class="body field3c settle">
-    <figure class="vid" data-video="yuja-scene" data-chain="1" data-rate="1.5" data-rest="2.5" data-label="비 오는 둘째 날 현장"><span class="vtag">둘째 날 · 비가 와도 배너 앞 줄</span></figure>
+    <figure class="vid" data-video="yuja-scene" data-chain="1" data-rate="1.5" data-rest="2.5" data-label="비 오는 둘째 날 현장"><span class="vtag">둘째 날 · 비가 와도 배너 앞 줄</span></figure>
     <figure class="vid contain" data-video="settle-mail" data-chain="2" data-once data-label="정산 메일 · 전자세금계산서"><span class="vtag">정산 메일</span></figure>
     <div class="yjtile">
       <span class="vtag">방문객이 남긴 네컷</span>
@@ -322,21 +321,21 @@
 <section class="slide" data-id="field-gstar-store" data-from="soma" data-part="03 국내 성과" data-topic="현장 활동" data-section="03 국내 성과">
   <header>
     <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#수행 과정</span><span class="kt">#네컷사진 포토존</span><span class="kt">#고흥 이후</span></p>
-    <h2>축제 너머 <em>전시회 · 매장</em>으로</h2>
+    <h2>축제 너머 <em>전시회 · 매장</em>으로</h2>
     <p class="sub">클로버문고 향수 만화전시회 3개월 유료 계약 외 3곳 운영 중, 다음 현장도 준비 중</p>
   </header>
   <div class="body clover">
     <article class="cv-main">
       <figure class="vid" data-video="clover-expo" data-label="클로버문고 전시회 전용 프레임 · 담당자 답장"><span class="vtag">전시회 전용 프레임 → 담당자 답장</span></figure>
       <div class="cv-cap">
-        <p class="when">전시회 · 3개월 유료 계약</p>
+        <p class="when">전시회 · 3개월 유료 계약</p>
         <h3>클로버문고 향수 만화전시회</h3>
       </div>
     </article>
     <div class="cv-side">
-      <article><figure class="photo" data-photo="gstar-1" data-label="지스타 2026 부스"></figure><div><p class="when">행사 · 부스</p><h3>지스타 2026<br>캐릭터 프레임</h3></div></article>
-      <article><figure class="photo" data-photo="jeju88-1" data-label="JEJU 88 SHOOT 손님 네컷"></figure><div><p class="when">B2B 매장 · PoC</p><h3>JEJU 88 SHOOT</h3></div></article>
-      <article><figure class="photo" data-photo="store-2" data-label="양쉐프양구이"></figure><div><p class="when">B2B 매장 · PoC</p><h3>양쉐프양구이</h3></div></article>
+      <article><figure class="photo" data-photo="gstar-1" data-label="지스타 2026 부스"></figure><div><p class="when">행사 · 부스</p><h3>지스타 2026<br>캐릭터 프레임</h3></div></article>
+      <article><figure class="photo" data-photo="jeju88-1" data-label="JEJU 88 SHOOT 손님 네컷"></figure><div><p class="when">B2B 매장 · PoC</p><h3>JEJU 88 SHOOT</h3></div></article>
+      <article><figure class="photo" data-photo="store-2" data-label="양쉐프양구이"></figure><div><p class="when">B2B 매장 · PoC</p><h3>양쉐프양구이</h3></div></article>
     </div>
   </div>
 </section>
@@ -344,15 +343,18 @@
 <!-- 13 현장의 반응: 결과물 -->
 <section class="slide" data-id="showcase" data-part="03 국내 성과" data-topic="현장 반응" data-section="03 국내 성과">
   <header>
-    <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#현장의 반응</span><span class="kt">#방문객이 찍은 K-네컷</span></p>
-    <h2>방문객이 찍은 <em>K-네컷</em></h2>
-    <p class="sub">G-STAR 2026 캐릭터 프레임 63건 · 고흥유자축제 275건, 모두 방문객 본인의 폰으로 찍고 저장</p>
+    <p class="kicker"><b class="kc">03 국내 성과</b><span class="kt">#현장의 반응</span><span class="kt">#방문객이 찍은 K-⁠네컷</span></p>
+    <h2>방문객이 찍은 <em>K-⁠네컷</em></h2>
+    <p class="sub">G-⁠STAR 2026 캐릭터 프레임 63건 · 고흥유자축제 275건, 모두 방문객 본인의 폰으로 찍고 저장</p>
   </header>
-  <div class="body gw-show">
-    <figure class="vid" data-video="fourcut-showcase" data-label="G-STAR · 고흥 네컷 결과물"><img src="assets/video/fourcut-showcase.jpg" alt="G-STAR · 고흥유자축제 네컷 결과물 모음"><span class="vtag">G-STAR · 고흥 네컷 결과물 20초</span></figure>
-    <div class="side">
-      <figure class="gw-shot"><img src="assets/img/fr/gstar-showcase.jpg" alt="G-STAR 2026 캐릭터 프레임 네컷 8장"><figcaption>G-STAR 2026 · BEXCO</figcaption></figure>
-      <figure class="gw-shot"><img src="assets/img/fr/goheung-showcase.jpg" alt="고흥유자축제 배너 · 현장 · 프레임 · 411/275"><figcaption>고흥유자축제 · 전라남도 고흥</figcaption></figure>
+  <div class="body gw-show v3">
+    <div class="main">
+      <figure class="vid" data-video="fourcut-showcase" data-label="G-STAR · 고흥 네컷 결과물"><img src="assets/video/fourcut-showcase.jpg" alt="G-STAR · 고흥유자축제 네컷 결과물 모음"></figure>
+      <div class="nums"><p><b>63<small>건</small></b><span>G-⁠STAR 2026<br>나흘</span></p><p><b>275<small>건</small></b><span>고흥유자축제<br>나흘</span></p><p><b>0<small>대</small></b><span>현장에 놓은<br>포토부스</span></p></div>
+    </div>
+    <div class="wall">
+      <section><h4>G-⁠STAR 2026<span>게임 캐릭터 프레임</span></h4><div><img src="assets/img/fr/gs-2.jpg" alt="G-STAR 네컷"><img src="assets/img/fr/gs-6.jpg" alt="G-STAR 네컷"><img src="assets/img/fr/gs-1.jpg" alt="G-STAR 네컷"></div></section>
+      <section><h4>고흥유자축제<span>축제 전용 프레임</span></h4><div><img src="assets/photos/yuja-3.jpg" alt="고흥유자축제 네컷"><img src="assets/photos/yuja-4.webp" alt="고흥유자축제 네컷"><img src="assets/photos/yuja-5.webp" alt="고흥유자축제 네컷"></div></section>
     </div>
   </div>
 </section>
@@ -362,38 +364,38 @@
   <header>
     <p class="kicker"><b class="kc">04 실행력</b><span class="kt">#비가시연구소</span><span class="kt">#Venture Crew 2기 7개월</span></p>
     <h2>개발 + 영업, <em>2인 1조</em></h2>
-    <p class="sub">Venture Crew 7개월: 활동보고서 6회 · 전문가 멘토링 7회 · 센터 프로그램 3건 · 지원금 600만 원 집행</p>
+    <p class="sub">Venture Crew 7개월: 활동보고서 6회 · 전문가 멘토링 7회 · 센터 프로그램 3건 · 지원금 600만 원 집행</p>
   </header>
   <div class="body gw-team v3">
     <article class="mem a">
       <figure class="char"><img src="assets/img/char/sanghyeop.svg" alt="이상협 캐릭터"></figure>
       <div class="info">
-        <p class="role"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code-xml"/></svg></span>팀장 · AI · 개발 총괄</p>
+        <p class="role"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code-xml"/></svg></span>팀장 · AI · 개발 총괄</p>
         <h3>이상협<small>IT융합학부 3</small></h3>
         <div class="sec"><p class="lb">해 온 일</p><ul>
-          <li>QR 네컷 포토존 · 원격 촬영 개발</li>
-          <li>온디바이스 포즈 AI · 기술특허 3건 출원</li>
+          <li>QR 네컷 포토존 · 원격 촬영 개발</li>
+          <li>온디바이스 포즈 AI · 기술특허 3건 출원</li>
           <li>AI·SW마에스트로 17기 수료</li></ul></div>
         <div class="sec go"><p class="lb">탐방에서</p><ul>
-          <li>간담회 발표 · Q&amp;A (영어)</li>
-          <li>영문 빌드 · 미국 전용 프레임 운영</li>
-          <li>앱 로그 · 전환율 분석</li></ul></div>
+          <li>간담회 발표 · Q&amp;A (영어)</li>
+          <li>영문 빌드 · 미국 전용 프레임 운영</li>
+          <li>앱 로그 · 전환율 분석</li></ul></div>
         <div class="chips"><span>💻 개발</span><span>🎤 발표</span><span>📊 데이터</span></div>
       </div>
     </article>
     <article class="mem b">
       <figure class="char"><img src="assets/img/char/juyeon.svg" alt="이주연 캐릭터"></figure>
       <div class="info">
-        <p class="role"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-handshake"/></svg></span>B2B · B2G 영업 · 운영</p>
+        <p class="role"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-handshake"/></svg></span>B2B · B2G 영업 · 운영</p>
         <h3>이주연<small>경영정보학과 4</small></h3>
         <div class="sec"><p class="lb">해 온 일</p><ul>
-          <li>축제 · 매장 컨택과 제안서 작성</li>
+          <li>축제 · 매장 컨택과 제안서 작성</li>
           <li>행사 전용 프레임 기획</li>
-          <li>운영 대시보드 · 지표(PostHog) 관리</li></ul></div>
+          <li>운영 대시보드 · 지표(PostHog) 관리</li></ul></div>
         <div class="sec go"><p class="lb">탐방에서</p><ul>
-          <li>기관 · 매장 섭외와 일정 관리</li>
-          <li>영어 설문 · 인터뷰, 매장 파일럿 제안</li>
-          <li>회의록 · 증빙 · 예산 정산</li></ul></div>
+          <li>기관 · 매장 섭외와 일정 관리</li>
+          <li>영어 설문 · 인터뷰, 매장 파일럿 제안</li>
+          <li>회의록 · 증빙 · 예산 정산</li></ul></div>
         <div class="chips"><span>🤝 섭외</span><span>📝 인터뷰</span><span>🧾 운영</span></div>
       </div>
     </article>
@@ -403,31 +405,31 @@
 <!-- 15 미국 섭외 메일 · 답장 -->
 <section class="slide" data-id="outreach-mail" data-part="04 실행력" data-topic="미국 섭외" data-section="04 실행력">
   <header>
-    <p class="kicker"><b class="kc">04 실행력</b><span class="kt">#미국 기관 섭외</span><span class="kt">#보낸 메일 · 받은 답장</span></p>
+    <p class="kicker"><b class="kc">04 실행력</b><span class="kt">#미국 기관 섭외</span><span class="kt">#보낸 메일 · 받은 답장</span></p>
     <h2>선발 전 섭외, <em>KOTRA 회신</em></h2>
-    <p class="sub">기관마다 맞춤 메일 · 실제 운영 중인 포토존 링크 · 결과물 GIF · 쇼츠 3편을 함께 보내 “써 보고 의견 주기”를 부탁</p>
+    <p class="sub">기관마다 맞춤 메일 · 실제 운영 중인 포토존 링크 · 결과물 GIF · 쇼츠 3편을 함께 보내 “써 보고 의견 주기”를 부탁</p>
   </header>
   <div class="body gw-mail">
     <div class="thread">
-      <article class="mailcard"><div class="hd"><span class="av">이</span><p class="who">이상협 → KOTRA 실리콘밸리무역관<small>보낸 메일 · 국문</small></p><p class="when">2026. 12. 11.(금) 23:49</p></div>
+      <article class="mailcard"><div class="hd"><span class="av">이</span><p class="who">이상협 → KOTRA 실리콘밸리무역관<small>보낸 메일 · 국문</small></p><p class="when">2026. 12. 11.(금) 23:49</p></div>
         <p class="subj">[방문·상담 요청] 대학생 창업팀의 QR 네컷 포토존 앱, 미국 한국식 포토부스 시장 상담 요청 (1월 7일 오후)</p>
-        <p class="bodytxt">1월 7일(목) 오후 30분 상담 요청 · 같은 날 오전 같은 건물의 KIC 실리콘밸리 방문 · 미국 한국식 포토부스 · 사진 앱 시장 동향, 한인 상권 협업 관행, 초기 스타트업 지원 제도 문의</p>
-        <div class="attach"><span>📎 G-STAR · 고흥 네컷 GIF</span><span>📎 G-STAR 결과물</span><span>📎 고흥 현장 · 411/275</span><span>🔗 peakpic.app/go/2026gstar</span></div></article>
-      <article class="mailcard reply shot"><span class="st ok badge">섭외 확정 · 12/16 회신</span>
-        <p class="cap"><b>KOTRA 실리콘밸리무역관 답장</b> · Gmail 원본 캡처 (담당자 이름 · 연락처는 가림)</p>
-        <figure><img src="assets/img/fr/kotra-reply.png" alt="KOTRA 실리콘밸리무역관 회신 메일: 1/7(목) 오후 1:30 미팅 가능합니다. 미국 출장 확정되면 추가 회신 부탁합니다."><i class="hl" style="left:4.4%;top:39%;width:20.4%;height:6.2%"></i><span class="callout">“1/7(목) 오후 1:30<br>미팅 가능합니다.”</span></figure></article>
+        <p class="bodytxt">1월 7일(목) 오후 30분 상담 요청 · 같은 날 오전 같은 건물의 KIC 실리콘밸리 방문 · 미국 한국식 포토부스 · 사진 앱 시장 동향, 한인 상권 협업 관행, 초기 스타트업 지원 제도 문의</p>
+        <div class="attach"><span>📎 G-⁠STAR · 고흥 네컷 GIF</span><span>📎 G-⁠STAR 결과물</span><span>📎 고흥 현장 · 411/275</span><span>🔗 peakpic.app/go/2026gstar</span></div></article>
+      <article class="mailcard reply shot"><span class="st ok badge">섭외 확정 · 12/16 회신</span>
+        <p class="cap"><b>KOTRA 실리콘밸리무역관 답장</b> · Gmail 원본 캡처 (담당자 이름 · 연락처는 가림)</p>
+        <figure><img src="assets/img/fr/kotra-reply.png" alt="KOTRA 실리콘밸리무역관 회신 메일: 1/7(목) 오후 1:30 미팅 가능합니다. 미국 출장 확정되면 추가 회신 부탁합니다."><i class="hl" style="left:4.8%;top:13.9cqw;width:19.6%;height:2.7cqw"></i><span class="callout">“1/7(목) 오후 1:30<br>미팅 가능합니다.”</span></figure></article>
 
     </div>
     <div class="side">
-      <article class="mailcard reply"><span class="st ok badge">섭외 확정</span><div class="hd"><span class="av">M</span><p class="who">노수진 멘토 · Meta 현직자<small>AI·SW마에스트로 17기 담당 멘토</small></p><p class="when">2026. 12. 11.</p></div>
-        <p class="quote" style="font-size:25px">Meta Menlo Park 답사 · 기술 간담회 <em>수락</em></p>
-        <p class="bodytxt">1월 8일(금) 15:30~17:30 · 카메라 · AR UX, 온디바이스 포즈 AI 피드백. 함께 계신 현직자분들의 포토존 체험 · 의견도 부탁</p></article>
-      <article class="mailcard"><span class="st field badge">회신 대기 · 현장 검증</span><div class="hd"><span class="av">이</span><p class="who">이상협 → UC Berkeley SkyDeck<small>보낸 메일 · 영문</small></p><p class="when">2026. 12. 11.(금) 23:50</p></div>
+      <article class="mailcard reply"><span class="st ok badge">섭외 확정</span><div class="hd"><span class="av">M</span><p class="who">노수진 멘토 · Meta 현직자<small>AI·SW마에스트로 17기 담당 멘토</small></p><p class="when">2026. 12. 11.</p></div>
+        <p class="quote" style="font-size:25px">Meta Menlo Park 답사 · 기술 간담회 <em>수락</em></p>
+        <p class="bodytxt">1월 8일(금) 15:30~17:30 · 카메라 · AR UX, 온디바이스 포즈 AI 피드백. 함께 계신 현직자분들의 포토존 체험 · 의견도 부탁</p></article>
+      <article class="mailcard"><span class="st field badge">회신 대기 · 현장 검증</span><div class="hd"><span class="av">이</span><p class="who">이상협 → UC Berkeley SkyDeck<small>보낸 메일 · 영문</small></p><p class="when">2026. 12. 11.(금) 23:50</p></div>
         <p class="subj">Student founders from Korea — a short SkyDeck visit on Jan 12?</p>
-        <p class="bodytxt">1월 12일 SkyDeck 견학 · 짧은 피드백 요청. 회신 전에도 Downtown Berkeley · UC Berkeley 캠퍼스 현장 검증으로 진행</p></article>
+        <p class="bodytxt">1월 12일 SkyDeck 견학 · 짧은 피드백 요청. 회신 전에도 Downtown Berkeley · UC Berkeley 캠퍼스 현장 검증으로 진행</p></article>
       <div class="what"><p>섭외 메일에 담은 것</p><ul>
         <li>실제 운영 중인 포토존 링크로 <b>먼저 써 보기</b></li>
-        <li>3분 설문 · 10~15분 인터뷰 부탁</li>
+        <li>3분 설문 · 10~15분 인터뷰 부탁</li>
         <li>방문이 취소돼도 <b>무료 QR 포토존</b>을 만들어 드리겠다고 제안</li></ul></div>
     </div>
   </div>
@@ -438,22 +440,22 @@
   <header>
     <p class="kicker"><b class="kc">04 실행력</b><span class="kt">#기관 섭외 현황</span><span class="kt">#2026. 12. 17. 기준</span></p>
     <h2>섭외 현황: <em>확정 3곳</em></h2>
-    <p class="sub">회신을 기다리는 곳은 그 시간에 해당 장소 일대에서 현장 검증을 먼저 하고, 회신이 오면 간담회를 더합니다</p>
+    <p class="sub">회신 대기 기관은 같은 시간에 현장 검증 먼저, 회신이 오면 간담회 추가</p>
   </header>
   <div class="body gw-board v2">
     <div class="col ok"><header><span class="gi g"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail-check"/></svg></span><b>섭외 확정</b><span>3곳</span></header>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-landmark"/></svg></span><div><h4>KIC 실리콘밸리</h4><p>미국 진출 · 법인 · CCPA · 지원 프로그램 상담</p><span class="when">1. 7.(목) 10:00 · San Jose</span></div></div>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building-2"/></svg></span><div><h4>KOTRA 실리콘밸리무역관</h4><p>미국 포토부스 · 사진 앱 시장 동향, 한인 상권 협업</p><span class="when">1. 7.(목) 13:30</span><span class="ev">12/16 메일 회신</span></div></div>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg></span><div><h4>Meta 현직자 · 노수진 멘토</h4><p>카메라 · AR UX, 온디바이스 포즈 AI 피드백</p><span class="when">1. 8.(금) 15:30 · Menlo Park</span><span class="ev">12/11 수락</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-landmark"/></svg></span><div><h4>KIC 실리콘밸리</h4><p>미국 진출 · 법인 · CCPA 상담</p><span class="when">1. 7.(목) 10:00</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-building-2"/></svg></span><div><h4>KOTRA 실리콘밸리무역관</h4><p>미국 포토부스 · 사진 앱 시장 동향, 한인 상권 협업</p><span class="when">1. 7.(목) 13:30</span><span class="ev">12/16 메일 회신</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg></span><div><h4>Meta 현직자 · 노수진 멘토</h4><p>카메라 · AR UX, 온디바이스 포즈 AI 피드백</p><span class="when">1. 8.(금) 15:30</span><span class="ev">12/11 수락</span></div></div>
     </div>
-    <div class="col pend"><header><span class="gi r"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg></span><b>섭외 중</b><span>3곳 · 회신 대기</span></header>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-images"/></svg></span><div><h4>LIFE4CUTS USA</h4><p>Japantown · H Mart San Jose 점주 인터뷰, QR 포토존 협업 제안</p><span class="when">1. 7.(목) · 1. 9.(토)</span></div></div>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><h4>Plug and Play Tech Center</h4><p>액셀러레이터 견학, 투자 관점 시장성 피드백</p><span class="when">1. 11.(월) 10:00 · Sunnyvale</span></div></div>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><div><h4>Bay Area K Group 등</h4><p>한인 창업가 · 초기 투자사 Q&amp;A, 초기 고객 확보 사례</p><span class="when">1. 11.(월) 13:30</span></div></div>
+    <div class="col pend"><header><span class="gi r"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg></span><b>섭외 중</b><span>3곳 · 회신 대기</span></header>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-images"/></svg></span><div><h4>LIFE4CUTS USA</h4><p>Japantown · H Mart San Jose 점주 인터뷰, QR 포토존 협업 제안</p><span class="when">1. 7.(목) · 1. 9.(토)</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><h4>Plug and Play Tech Center</h4><p>액셀러레이터 견학, 투자 관점 시장성 피드백</p><span class="when">1. 11.(월) 10:00 · Sunnyvale</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><div><h4>Bay Area K Group 등</h4><p>한인 창업가 · 초기 투자사 Q&amp;A, 초기 고객 확보 사례</p><span class="when">1. 11.(월) 13:30</span></div></div>
     </div>
     <div class="col field"><header><span class="gi b"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-footprints"/></svg></span><b>현장 검증</b><span>약속 없이 바로</span></header>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lightbulb"/></svg></span><div><h4>UC Berkeley SkyDeck</h4><p>창업 공간 이용 학생 · 방문객 대상 체험 · 인터뷰</p><span class="when">1. 12.(화) 10:00</span><span class="ev">12/11 메일 발송</span></div></div>
-      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-graduation-cap"/></svg></span><div><h4>Stanford · SJSU 캠퍼스</h4><p>대학생 QR 네컷 체험 테스트 · 설문</p><span class="when">1. 8.(금) · 1. 7.(목)</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lightbulb"/></svg></span><div><h4>UC Berkeley SkyDeck</h4><p>창업 공간 이용 학생 · 방문객 대상 체험 · 인터뷰</p><span class="when">1. 12.(화) 10:00</span><span class="ev">12/11 메일 발송</span></div></div>
+      <div class="org"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-graduation-cap"/></svg></span><div><h4>Stanford · SJSU 캠퍼스</h4><p>대학생 QR 네컷 체험 테스트 · 설문</p><span class="when">1. 8.(금) · 1. 7.(목)</span></div></div>
       <figure class="tip"><img src="assets/photos/yuja-1.jpg" alt=""><figcaption>QR 포스터와 방문객의 폰만 있으면 약속 없이도 그 자리에서 테스트</figcaption></figure>
     </div>
   </div>
@@ -464,18 +466,18 @@
   <header>
     <p class="kicker"><b class="kc">05 탐방 계획</b><span class="kt">#검증 가설</span><span class="kt">#성공 기준</span></p>
     <h2>국내 기준선 → <em>미국 성공 기준</em></h2>
-    <p class="sub">다섯 가지 가설마다 국내에서 확인한 숫자와 미국에서의 성공 기준을 미리 정했습니다</p>
+    <p class="sub">가설 다섯 가지, 국내에서 확인한 숫자와 미리 정한 미국 성공 기준</p>
   </header>
   <div class="body">
-    <table class="gw-table v2">
-      <colgroup><col style="width:230px"><col style="width:500px"><col><col style="width:360px"></colgroup>
+    <table class="gw-table v2 v3">
+      <colgroup><col style="width:270px"><col style="width:540px"><col><col style="width:370px"></colgroup>
       <thead><tr><th>가설</th><th>국내에서 확인한 것</th><th>미국 검증 방법</th><th>성공 기준</th></tr></thead>
       <tbody>
-        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span>문제 · 수요</td><td>설문 54명 중 85.2% 재촬영 경험, 92.6% “직접 조정하고 싶다”, WAVE 73명 중 93.2% 사용 의향</td><td>대학 · 관광지에서 2분 체험 후 설문 100명 · 심층 인터뷰 20명</td><td>재촬영 경험 70% 이상, 원격 조작 선호 60% 이상</td></tr>
-        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span>사용성</td><td>종단 지연 167~201ms, P2P 직접 연결 97%</td><td>미국 기기 · 통신망에서 연결 성공률 · 지연 실측, 설명 없이 네컷을 완성하는지 앱 로그로 확인</td><td>연결 성공 90% 이상, 체험자 네컷 저장 50% 이상</td></tr>
-        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-badge-dollar-sign"/></svg></span>지불의향</td><td>Pro 구독 9건, 매장 1년 이용권 369,000원</td><td>포토부스(2장 약 US$10) 대비 네컷 1회 · Pro 구독 적정가 질문</td><td>Pro 구독 의향 30% 이상, 적정 가격대 도출</td></tr>
-        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span>B2B 도입</td><td>고흥 입장 411명 · 저장 275건, G-STAR 63건, 매장 PoC 2곳</td><td>포토부스 매장 · 한인 상권 · 관광지 매장에 전용 프레임 · QR을 현장에서 만들어 무료 파일럿 제안</td><td>점주 인터뷰 5곳, 파일럿 수락 3곳</td></tr>
-        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-presentation"/></svg></span>사업성</td><td>개인사업자 등록, 누적 매출 450,000원, 기술특허 3건 출원</td><td>지원기관 · 대학 창업센터 · 액셀러레이터 · 투자사 간담회에서 국내 지표와 현지 결과 발표</td><td>간담회 3회 이상, 투자사 · 액셀러레이터 피드백 2건 이상</td></tr>
+        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span>문제 · 수요</td><td>54명 중 재촬영 <b>85.2%</b> · 직접 조정 <b>92.6%</b><br>WAVE 73명 중 사용 의향 <b>93.2%</b></td><td>대학 · 관광지에서 2분 체험<br>설문 100명 · 심층 인터뷰 20명</td><td>재촬영 경험 <b>70% 이상</b><br>원격 조작 선호 <b>60% 이상</b></td></tr>
+        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span>사용성</td><td>종단 지연 <b>167~201ms</b><br>P2P 직접 연결 <b>97%</b></td><td>미국 기기 · 통신망에서 연결 · 지연 실측<br>설명 없이 네컷 완성하는지 로그로 확인</td><td>연결 성공 <b>90% 이상</b><br>네컷 저장 <b>50% 이상</b></td></tr>
+        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-badge-dollar-sign"/></svg></span>지불의향</td><td>Pro 구독 <b>9건</b><br>매장 1년 이용권 <b>369,000원</b></td><td>포토부스(2장 약 US$10)와 비교해<br>네컷 1회 · Pro 구독 적정가 질문</td><td>Pro 구독 의향 <b>30% 이상</b><br>적정 가격대 도출</td></tr>
+        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span>B2B 도입</td><td>고흥 입장 411명 → 저장 <b>275건</b><br>G-⁠STAR <b>63건</b> · 매장 PoC <b>2곳</b></td><td>부스 매장 · 한인 상권 · 관광지 매장에<br>전용 프레임 · QR 무료 파일럿 제안</td><td>점주 인터뷰 <b>5곳</b><br>파일럿 수락 <b>3곳</b></td></tr>
+        <tr><td><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-presentation"/></svg></span>사업성</td><td>누적 매출 <b>45만 원</b> · 개인사업자 등록<br>기술특허 출원 <b>3건</b></td><td>지원기관 · 창업센터 · 투자사 간담회에서<br>국내 지표와 현지 결과 발표</td><td>간담회 <b>3회 이상</b><br>투자 관점 피드백 <b>2건 이상</b></td></tr>
       </tbody>
     </table>
   </div>
@@ -485,7 +487,7 @@
 <section class="slide gw-map" data-id="route-map" data-part="05 탐방 계획" data-topic="동선 지도" data-section="05 탐방 계획">
   <header>
     <p class="kicker"><b class="kc">05 탐방 계획</b><span class="kt">#8일 동선 지도</span><span class="kt">#숫자를 누르면 그날 동선</span></p>
-    <h2>SF 숙소 거점, <em>8일 · 48.5시간</em></h2>
+    <h2>SF 숙소 거점, <em>8일 · 48.5시간</em></h2>
   </header>
   <div class="gw-mapbody" data-gw-map>
     <div class="gw-mapwrap"><svg class="bay-svg" viewBox="0 0 1000 946" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="샌프란시스코 · 실리콘밸리 탐방 동선 지도">
@@ -512,8 +514,6 @@
 <text class="city" x="141.3" y="329.2">Daly City</text>
 <text class="city" x="282.6" y="514.4">San Mateo</text>
 <text class="city" x="347.8" y="606.3">Redwood City</text>
-<text class="city" x="440.2" y="655.6">Palo Alto</text>
-<text class="city" x="782.6" y="685.8">Milpitas</text>
 <text class="city" x="684.8" y="521.2">Fremont</text>
 <text class="city" x="163.0" y="631.0">Half Moon Bay</text>
 <text class="city" x="548.9" y="363.5">Hayward</text>
@@ -534,16 +534,16 @@
 <text class="sfboxt" x="157.6" y="145.6">시내 확대 ▸</text>
 <g class="stops">
 <g class="stop base d1 d8" data-stop="sfo"><circle class="halo" cx="262.0" cy="423.4" r="17"/><circle class="pin" cx="262.0" cy="423.4" r="9"/><text class="sl" x="276.0" y="429.4" text-anchor="start">SFO 공항</text></g>
-<g class="stop ok d2" data-stop="kic"><circle class="halo" cx="733.2" cy="733.8" r="17"/><circle class="pin" cx="733.2" cy="733.8" r="9"/><text class="sl" x="749.2" y="723.8" text-anchor="start">KIC 실리콘밸리 · KOTRA 무역관</text></g>
-<g class="stop field d2" data-stop="sjsu"><circle class="halo" cx="803.2" cy="815.9" r="17"/><circle class="pin" cx="803.2" cy="815.9" r="9"/><text class="sl" x="817.2" y="823.9" text-anchor="start">SJSU · San Jose</text></g>
+<g class="stop ok d2" data-stop="kic"><circle class="halo" cx="733.2" cy="733.8" r="17"/><circle class="pin" cx="733.2" cy="733.8" r="9"/><text class="sl" x="749.2" y="723.8" text-anchor="start">KIC 실리콘밸리 · KOTRA 무역관</text></g>
+<g class="stop field d2" data-stop="sjsu"><circle class="halo" cx="803.2" cy="815.9" r="17"/><circle class="pin" cx="803.2" cy="815.9" r="9"/><text class="sl" x="817.2" y="823.9" text-anchor="start">SJSU · San Jose</text></g>
 <g class="stop pend d2" data-stop="hmart"><circle class="halo" cx="684.8" cy="865.5" r="17"/><circle class="pin" cx="684.8" cy="865.5" r="9"/><text class="sl" x="670.8" y="887.5" text-anchor="end">LIFE4CUTS H Mart San Jose</text></g>
 <g class="stop field d3" data-stop="stan"><circle class="halo" cx="489.5" cy="689.2" r="17"/><circle class="pin" cx="489.5" cy="689.2" r="9"/><text class="sl" x="475.5" y="697.2" text-anchor="end">Stanford 캠퍼스</text></g>
-<g class="stop visit d3" data-stop="chm"><circle class="halo" cx="589.8" cy="707.4" r="17"/><circle class="pin" cx="589.8" cy="707.4" r="9"/><text class="sl" x="589.8" y="691.4" text-anchor="middle">Computer History Museum</text></g>
+<g class="stop visit d3" data-stop="chm"><circle class="halo" cx="589.8" cy="707.4" r="17"/><circle class="pin" cx="589.8" cy="707.4" r="9"/><text class="sl" x="604.8" y="698.4" text-anchor="start">Computer History Museum</text></g>
 <g class="stop ok d3" data-stop="meta"><circle class="halo" cx="512.6" cy="610.7" r="17"/><circle class="pin" cx="512.6" cy="610.7" r="9"/><text class="sl" x="526.6" y="600.7" text-anchor="start">Meta (Menlo Park)</text></g>
 <g class="stop pend d6" data-stop="pnp"><circle class="halo" cx="659.0" cy="745.4" r="17"/><circle class="pin" cx="659.0" cy="745.4" r="9"/><text class="sl" x="645.0" y="769.4" text-anchor="end">Plug and Play (Sunnyvale)</text></g>
 <g class="stop pend d6" data-stop="kg"><circle class="halo" cx="722.6" cy="789.9" r="17"/><circle class="pin" cx="722.6" cy="789.9" r="9"/><text class="sl" x="708.6" y="815.9" text-anchor="end">Bay Area K Group (Santa Clara)</text></g>
-<g class="stop field d6" data-stop="vf"><circle class="halo" cx="732.0" cy="830.5" r="17"/><circle class="pin" cx="732.0" cy="830.5" r="9"/><text class="sl" x="746.0" y="852.5" text-anchor="start">Valley Fair · Santana Row</text></g>
-<g class="stop field d7" data-stop="sky"><circle class="halo" cx="385.9" cy="82.3" r="17"/><circle class="pin" cx="385.9" cy="82.3" r="9"/><text class="sl" x="399.9" y="88.3" text-anchor="start">UC Berkeley · SkyDeck</text></g>
+<g class="stop field d6" data-stop="vf"><circle class="halo" cx="732.0" cy="830.5" r="17"/><circle class="pin" cx="732.0" cy="830.5" r="9"/><text class="sl" x="746.0" y="852.5" text-anchor="start">Valley Fair · Santana Row</text></g>
+<g class="stop field d7" data-stop="sky"><circle class="halo" cx="385.9" cy="82.3" r="17"/><circle class="pin" cx="385.9" cy="82.3" r="9"/><text class="sl" x="399.9" y="88.3" text-anchor="start">UC Berkeley · SkyDeck</text></g>
 <g class="stop base hotel d1 d2 d3 d4 d5 d6 d7 d8"><circle class="halo" cx="231.0" cy="194.8" r="19"/><rect class="home" x="220.0" y="183.8" width="22" height="22" rx="6"/><text class="hm" x="231.0" y="201.8">⌂</text></g>
 </g>
 <g class="scale"><path d="M810.0,906.4 h123.2" /><path d="M810.0,906.4 v-8 M933.2,906.4 v-8"/><text x="871.6" y="894.4">10 km</text></g>
@@ -581,12 +581,12 @@
 <path class="route d6" data-day="6" d="M437.2,238.3 L520.4,332.7 L535.6,490.9"/>
 </g><defs><marker id="mArr2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="context-stroke"/></marker></defs>
 <g class="stops">
-<g class="stop field d4"><circle class="halo" cx="291.2" cy="264.8" r="17"/><circle class="pin" cx="291.2" cy="264.8" r="9"/><text class="sl" x="291.2" y="238.8" text-anchor="middle">Japantown · LIFE4CUTS</text></g>
-<g class="stop field d5"><circle class="halo" cx="417.3" cy="75.3" r="17"/><circle class="pin" cx="417.3" cy="75.3" r="9"/><text class="sl" x="401.3" y="105.3" text-anchor="end">Pier 39 · Fisherman's Wharf</text></g>
-<g class="stop base hotel d1 d2 d3 d4 d5 d6 d7 d8"><circle class="halo" cx="432.0" cy="243.0" r="20"/><rect class="home" x="420.0" y="231.0" width="24" height="24" rx="6"/><text class="hm" x="432.0" y="251.0">⌂</text><text class="sl" x="454.0" y="283.0">숙소 · Union Square</text></g>
-</g></svg><span class="cap">샌프란시스코 시내 (도보 · BART)</span></div>
+<g class="stop field d4"><circle class="halo" cx="291.2" cy="264.8" r="17"/><circle class="pin" cx="291.2" cy="264.8" r="9"/><text class="sl" x="291.2" y="238.8" text-anchor="middle">Japantown · LIFE4CUTS</text></g>
+<g class="stop field d5"><circle class="halo" cx="417.3" cy="75.3" r="17"/><circle class="pin" cx="417.3" cy="75.3" r="9"/><text class="sl" x="401.3" y="105.3" text-anchor="end">Pier 39 · Fisherman's Wharf</text></g>
+<g class="stop base hotel d1 d2 d3 d4 d5 d6 d7 d8"><circle class="halo" cx="432.0" cy="243.0" r="20"/><rect class="home" x="420.0" y="231.0" width="24" height="24" rx="6"/><text class="hm" x="432.0" y="251.0">⌂</text><text class="sl" x="454.0" y="283.0">숙소 · Union Square</text></g>
+</g></svg><span class="cap">샌프란시스코 시내 (도보 · BART)</span></div>
         <div class="gw-legend">
-          <div><i class="ok"></i>섭외 확정</div><div><i class="pend"></i>섭외 중</div><div><i class="field"></i>현장 검증</div><div><i class="visit"></i>견학</div><div><i class="base"></i>공항</div><div><u></u>Caltrain · BART</div>
+          <div><i class="ok"></i>섭외 확정</div><div><i class="pend"></i>섭외 중</div><div><i class="field"></i>현장 검증</div><div><i class="visit"></i>견학</div><div><i class="base"></i>공항</div><div><u></u>Caltrain · BART</div>
           <p class="tot">현지 활동 <b>48.5</b>시간<br>(기준 28시간 이상)</p>
         </div>
       </div>
@@ -602,8 +602,8 @@
     <p class="kicker"><b class="kc">05 탐방 계획</b><span class="kt">#일정표</span><span class="kt">#2027. 1. 6. ~ 1. 13.</span></p>
     <h2>평일 <em>간담회</em>, 주말 <em>관광지 검증</em></h2>
   </header>
-  <div class="gw-tt-legend"><span class="st ok">섭외 확정</span><span class="st pend">섭외 중</span><span class="st field">현장 검증</span><span class="st visit">견학</span></div>
-  <div class="body gw-tt" data-gw-tt></div>
+  <div class="gw-tt-legend v3"><span class="st ok">섭외 확정</span><span class="st pend">섭외 중</span><span class="st field">현장 검증</span><span class="st visit">견학</span></div>
+  <div class="body gw-tt v3" data-gw-tt></div>
 </section>
 
 <!-- 20 해낼 수 있는 이유 -->
@@ -611,29 +611,29 @@
   <header>
     <p class="kicker"><b class="kc">05 탐방 계획</b><span class="kt">#실행 가능성</span></p>
     <h2>실행 가능한 이유 <em>4가지</em></h2>
-    <p class="sub">처음 해 보는 일이 아니라, 국내에서 이미 해 본 일을 장소만 바꿔 반복합니다</p>
+    <p class="sub">국내에서 이미 해 본 일을 장소만 바꿔 반복</p>
   </header>
   <div class="body gw-why v3">
     <article class="pc tri">
-      <div class="bg3"><figure><img src="assets/photos/wave-2.webp" alt=""><span>WAVE 2026 · 설문 73명</span></figure><figure><img src="assets/photos/yuja-1.jpg" alt=""><span>고흥유자축제 · 411 → 275</span></figure><figure><img src="assets/photos/gstar-1.jpg" alt=""><span>G-STAR 2026 · 63건</span></figure></div>
-      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-repeat-2"/></svg></span><div><p class="k">01 경험</p><h3>같은 방식을 <em>이미 세 번</em></h3><p class="t">박람회 설문 · 축제 QR 포토존 · 게임쇼 캐릭터 프레임. 현장 세팅부터 모객 · 숫자 기록까지 해 봤습니다</p></div></div>
+      <div class="bg3"><figure><img src="assets/photos/wave-2.webp" alt=""><span>WAVE 2026 · 설문 73명</span></figure><figure><img src="assets/photos/yuja-1.jpg" alt=""><span>고흥유자축제 · 411 → 275</span></figure><figure><img src="assets/photos/gstar-1.jpg" alt=""><span>G-⁠STAR 2026 · 63건</span></figure></div>
+      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-repeat-2"/></svg></span><div><p class="k">01 경험</p><h3>같은 방식을 <em>이미 세 번</em></h3><p class="t">박람회 설문 · 축제 QR 포토존 · 게임쇼 프레임까지, 세팅 · 모객 · 기록 경험</p></div></div>
     </article>
     <article class="pc p2">
       <img class="bg" src="assets/photos/yuja-1.jpg" alt="" style="object-position:50% 70%">
       <div class="pola" style="right:34px;top:34px;transform:rotate(5deg)"><img src="assets/photos/yuja-3.jpg" alt=""><span>QR로 찍은 네컷</span></div>
       <div class="pola" style="right:178px;top:58px;transform:rotate(-6deg)"><img src="assets/img/fr/gs-2.jpg" alt=""><span>캐릭터 프레임</span></div>
-      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-package"/></svg></span><div><p class="k">02 준비</p><h3>준비물은 <em>이미 다</em></h3><p class="t">영문 빌드 · 미국 전용 프레임 · 영문 QR 배너 · 영문 설문. 매장 전용 프레임 · QR은 운영자 웹으로 현장에서 바로</p></div></div>
+      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-package"/></svg></span><div><p class="k">02 준비</p><h3>준비물은 <em>이미 다</em></h3><p class="t">영문 빌드 · 배너 · 설문 · 미국 전용 프레임. 매장 프레임 · QR은 현장에서 바로 제작</p></div></div>
     </article>
     <article class="pc light">
       <img class="bg" src="assets/img/b2b-mails.webp" alt="" style="object-position:0 0">
-      <figure class="mail"><img src="assets/img/fr/kotra-reply.png" alt="KOTRA 회신 메일 캡처"><b>KOTRA · 12/16 회신</b></figure>
-      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail-check"/></svg></span><div><p class="k">03 섭외</p><h3>섭외는 <em>이미 진행 중</em></h3><p class="t">KIC · KOTRA · Meta 확정. 회신 대기 기관은 같은 시간에 현장 검증으로 일정을 지킵니다</p>
+      <figure class="mail"><img src="assets/img/fr/kotra-reply.png" alt="KOTRA 회신 메일 캡처"><b>KOTRA · 12/16 회신</b></figure>
+      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail-check"/></svg></span><div><p class="k">03 섭외</p><h3>섭외는 <em>이미 진행 중</em></h3><p class="t">KIC · KOTRA · Meta 확정. 회신 대기 기관은 같은 시간에 현장 검증</p>
         <div class="ev"><span class="st ok">확정 3곳</span><span class="st pend">섭외 중 3곳</span><span class="st field">현장 검증 2곳</span></div></div></div>
     </article>
     <article class="pc">
-      <img class="bg" src="assets/img/shortbox-poster.webp" alt="" style="object-position:50% 40%"><span class="tag">폰 두 대로 쓰는 앱 · 홍보 쇼츠 장면</span>
-      <div class="roles"><span><b>이상협</b>발표 · 기술 · 로그 분석</span><span><b>이주연</b>섭외 · 설문 · 매장 미팅 · 정산</span></div>
-      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><div><p class="k">04 팀</p><h3>2인 1조, <em>역할 분담</em></h3><p class="t">폰 두 대로 쓰는 앱이라 둘이 바로 시연. 영어 간담회 · 설문, 매일 밤 회의록 · 토의</p></div></div>
+      <img class="bg" src="assets/img/shortbox-poster.webp" alt="" style="object-position:50% 40%"><span class="tag">폰 두 대로 쓰는 앱 · 홍보 쇼츠 장면</span>
+      <div class="roles"><span><b>이상협</b>발표 · 기술 · 로그 분석</span><span><b>이주연</b>섭외 · 설문 · 매장 미팅 · 정산</span></div>
+      <div class="tx"><span class="gi on"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-users"/></svg></span><div><p class="k">04 팀</p><h3>2인 1조, <em>역할 분담</em></h3><p class="t">폰 두 대로 쓰는 앱이라 둘이 바로 시연. 영어 간담회 · 설문, 매일 밤 회의록 · 토의</p></div></div>
     </article>
   </div>
 </section>
@@ -643,22 +643,24 @@
   <header>
     <p class="kicker"><b class="kc">05 탐방 계획</b><span class="kt">#소요 예산</span><span class="kt">#가등급 기준</span></p>
     <h2>1인 <em>2,987,980원</em>, 한도 이내</h2>
-    <p class="sub">항공 · 숙박 · 일비만 지원 예산으로, ESTA · 홍보물 · 식비 · 국내 이동은 자부담</p>
+    <p class="sub">항공 · 숙박 · 일비만 지원 예산으로, ESTA · 홍보물 · 식비 · 국내 이동은 자부담</p>
   </header>
-  <div class="body gw-budget">
+  <div class="body gw-budget v3">
     <div class="donut">
       <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="160" fill="none" stroke="#f1f0ee" stroke-width="64"/>
         <circle cx="200" cy="200" r="160" fill="none" stroke="#f4511e" stroke-width="64" stroke-dasharray="589.0 1005.3"/>
-        <circle cx="200" cy="200" r="160" fill="none" stroke="#3a3a3a" stroke-width="64" stroke-dasharray="310.2 1005.3" stroke-dashoffset="-589.0"/>
-        <circle cx="200" cy="200" r="160" fill="none" stroke="#a8a39b" stroke-width="64" stroke-dasharray="106.3 1005.3" stroke-dashoffset="-899.2"/></svg>
-      <div class="c"><b>597.6만</b><span>2인 합계(원)</span></div>
+        <circle cx="200" cy="200" r="160" fill="none" stroke="#17324f" stroke-width="64" stroke-dasharray="310.2 1005.3" stroke-dashoffset="-589.0"/>
+        <circle cx="200" cy="200" r="160" fill="none" stroke="#e3a72f" stroke-width="64" stroke-dasharray="106.3 1005.3" stroke-dashoffset="-899.2"/></svg>
+      <div class="c"><b>597.6만</b><span>2인 지원 합계(원)</span></div>
+      <ul class="lg"><li><i style="background:#f4511e"></i>항공 <b>58.6%</b></li><li><i style="background:#17324f"></i>숙박 <b>30.9%</b></li><li><i style="background:#e3a72f"></i>일비 <b>10.6%</b></li></ul>
+      <div class="cap1"><p><span>1인 신청액</span><b>2,987,980원</b></p><div><i></i></div><p><span>가등급 한도</span><b>3,000,000원</b></p></div>
     </div>
     <div class="rows">
-      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></span><div><h4>항공운임</h4></div><p>1,750,000원 × 2명 · 인천-샌프란시스코 왕복(이코노미), 실비 정산</p><b>3,500,000</b></div>
-      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bed-double"/></svg></span><div><h4>숙박비</h4></div><p>US$200 × 7박 × 1실(2인 1실) × 1,317원 · 가등급 상한 이내</p><b>1,843,800</b></div>
-      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-train-front"/></svg></span><div><h4>일비</h4></div><p>US$30 × 2명 × 8일 × 1,317원 · 현지 교통(Caltrain · BART) · 통신</p><b>632,160</b></div>
+      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></span><div><h4>항공운임</h4></div><p>1,750,000원 × 2명 · 인천-⁠샌프란시스코 왕복(이코노미), 실비 정산</p><b>3,500,000</b></div>
+      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bed-double"/></svg></span><div><h4>숙박비</h4></div><p>US$200 × 7박 × 1실(2인 1실) × 1,317원 · 가등급 상한 이내</p><b>1,843,800</b></div>
+      <div class="row"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-train-front"/></svg></span><div><h4>일비</h4></div><p>US$30 × 2명 × 8일 × 1,317원 · 현지 교통(Caltrain · BART) · 통신</p><b>632,160</b></div>
       <div class="row sum"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wallet"/></svg></span><div><h4>지원 합계</h4></div><p>1인 2,987,980원 (가등급 한도 300만 원 이내)</p><b>5,975,960</b></div>
-      <div class="row self"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-piggy-bank"/></svg></span><div><h4>자부담</h4></div><p>ESTA 105,360 · 영문 포스터 · 명함 100,000 · 식비 632,160 · 국내 이동 160,000</p><b>997,520</b></div>
+      <div class="row self"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-piggy-bank"/></svg></span><div><h4>자부담</h4></div><p>ESTA 105,360 · 포스터 · 명함 100,000 · 식비 632,160 · 국내 이동 160,000</p><b>997,520</b></div>
     </div>
   </div>
 </section>
@@ -668,21 +670,21 @@
   <header>
     <p class="kicker"><b class="kc">06 세계로 확산</b><span class="kt">#BM 반영</span><span class="kt">#후속 사업화</span></p>
     <h2>미국 검증 → <em>해외 진출 BM</em></h2>
-    <p class="sub">귀국 후 10일 안에 결과보고서 · 후속 사업화 계획서, 미국 파일럿 데이터는 IR · 정부 지원사업에 활용</p>
+    <p class="sub">귀국 후 10일 안에 결과보고서 · 후속 사업화 계획서, 미국 파일럿 데이터는 IR · 정부 지원사업에 활용</p>
   </header>
-  <div class="body gw-bm">
+  <div class="body gw-bm v3">
     <div class="map4">
-      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span><b>수요</b><p>미국 20대의 재촬영 문제 · 촬영 통제권 수요<small>→ 해외 광고 메시지 · 타깃 재설정</small></p></div>
-      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tag"/></svg></span><b>가격</b><p>네컷 지불의향 · Pro 구독가 · 매장형 요금<small>→ 국내 가격표(매장 1년 369,000원)의 미국판</small></p></div>
-      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-languages"/></svg></span><b>제품</b><p>영어 온보딩, 미국 통신망 연결 성공률, 현지 포즈 · 프레임<small>→ 원격 조작 동의 절차의 CCPA 적합성 점검</small></p></div>
-      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span><b>판로</b><p>현지 무료 파일럿 3곳의 운영 데이터<small>→ 한인 매장 · K-콘텐츠 행사 B2B, 미국 B2C 광고</small></p></div>
+      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span><b>수요</b><p>미국 20대의 재촬영 문제 · 촬영 통제권 수요<small>→ 해외 광고 메시지 · 타깃 재설정</small></p></div>
+      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tag"/></svg></span><b>가격</b><p>네컷 지불의향 · Pro 구독가 · 매장형 요금<small>→ 국내 가격표(매장 1년 369,000원)의 미국판</small></p></div>
+      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-languages"/></svg></span><b>제품</b><p>영어 온보딩, 미국 통신망 연결 성공률, 현지 포즈 · 프레임<small>→ 원격 조작 동의 절차의 CCPA 적합성 점검</small></p></div>
+      <div class="r"><span class="gi "><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-store"/></svg></span><b>판로</b><p>현지 무료 파일럿 3곳의 운영 데이터<small>→ 한인 매장 · K-⁠콘텐츠 행사 B2B, 미국 B2C 광고</small></p></div>
     </div>
     <div class="next"><p>후속 사업화 일정</p><ol>
-      <li><b>2027. 1.</b><span>현지 탐방 · 파일럿 3곳 설치(1. 12.)</span></li>
-      <li><b>1월 말</b><span>결과보고서 · 후속 사업화 계획서 제출</span></li>
+      <li><b>2027. 1.</b><span>현지 탐방 · 파일럿 3곳 설치(1. 12.)</span></li>
+      <li><b>1월 말</b><span>결과보고서 · 후속 사업화 계획서 제출</span></li>
       <li><b>2월</b><span>성과공유회 발표</span></li>
-      <li><b>상반기</b><span>파일럿 1개월 운영 데이터 → IR 자료 · 정부 창업지원사업 신청</span></li>
-      <li><b>하반기</b><span>미국 B2C 광고 · 한인 매장 · K-콘텐츠 행사 B2B, 동남아로 확장</span></li></ol>
+      <li><b>상반기</b><span>파일럿 1개월 운영 데이터 → IR 자료 · 정부 창업지원사업 신청</span></li>
+      <li><b>하반기</b><span>미국 B2C 광고 · 한인 매장 · K-⁠콘텐츠 행사 B2B, 동남아로 확장</span></li></ol>
       <div class="flags"><span>🇰🇷</span><i>→</i><span>🇺🇸</span><i>→</i><span>🇵🇭</span><span>🇻🇳</span><span>🇯🇵</span></div></div>
   </div>
 </section>
@@ -691,24 +693,26 @@
 <section class="slide" data-id="impact" data-from="soma" data-part="06 세계로 확산" data-topic="기대효과" data-section="06 세계로 확산">
   <header>
     <p class="kicker"><b class="kc">06 세계로 확산</b><span class="kt">#기대효과</span></p>
-    <h2><em>K-놀이문화</em>, 네컷을 세계로</h2>
+    <h2><em>K-⁠놀이문화</em>, 네컷을 세계로</h2>
   </header>
   <div class="body effect fx2">
     <div class="fx2-side">
       <article class="card pad">
+        <figure class="fxp"><img src="assets/photos/wave-2.webp" alt="박람회 방문객 체험" style="object-position:50% 42%"></figure>
         <p class="tag">사용자</p>
         <h3>부탁 촬영의 어색함이 사라진다</h3>
         <ul class="ticks">
-          <li>자기 폰 화면을 보며 구도 · 타이밍을 직접 지휘</li>
+          <li>자기 폰 화면을 보며 구도 · 타이밍을 직접 지휘</li>
           <li>포토부스에 가지 않아도 같은 네컷</li>
         </ul>
       </article>
       <article class="card pad">
+        <figure class="fxp"><img src="assets/photos/yuja-1.jpg" alt="고흥유자축제 QR 배너" style="object-position:50% 62%"></figure>
         <p class="tag">비즈니스</p>
         <h3>이용자가 늘어도 원가는 늘지 않는다</h3>
         <ul class="ticks">
           <li>B2C Pro 구독 + B2B 장기 계약의 이중 수익</li>
-          <li>장비 · 공간 없는 포토부스 대안</li>
+          <li>장비 · 공간 없는 포토부스 대안</li>
         </ul>
       </article>
     </div>
@@ -725,12 +729,12 @@
         </svg>
         <!-- globe:end -->
       <div class="fx2-txt">
-        <p class="tag">K-놀이문화 확산</p>
+        <p class="tag">K-⁠놀이문화 확산</p>
         <h3>한국에서 놀던 네컷을,<br><u class="mark">폰 두 대로 세계 어디서나</u></h3>
         <ul class="ticks">
-          <li>5개국 출시: 한국 · 필리핀 · 베트남 · 미국 · 일본</li>
-          <li>네컷이 번지는 미국 · 동남아에 앱 하나로</li>
-          <li>작은 지역 축제 · 상권도 QR 한 장으로 포토존</li>
+          <li>5개국 출시: 한국 · 필리핀 · 베트남 · 미국 · 일본</li>
+          <li>네컷이 번지는 미국 · 동남아에 앱 하나로</li>
+          <li>작은 지역 축제 · 상권도 QR 한 장으로 포토존</li>
         </ul>
         <p class="fx2-fm"><b>목표</b><span><strong>QR형 네컷의 퍼스트 무버</strong>네컷 부스를, 부스 없이 QR 하나로</span></p>
       </div>
@@ -739,41 +743,42 @@
 </section>
 
 <!-- 24 영어 피치 -->
-<section class="slide dark gw-pitch" data-id="pitch-en" data-part="06 세계로 확산" data-topic="영어 피치" data-section="06 세계로 확산">
+<section class="slide dark gw-pitch v3" data-id="pitch-en" data-part="06 세계로 확산" data-topic="영어 피치" data-section="06 세계로 확산">
   <header>
     <p class="kicker"><b class="kc">06 세계로 확산</b><span class="kt">#How we will pitch in San Francisco</span></p>
     <h2>Peakpic in 30 seconds</h2>
-    <p class="sub">현장 테스트 · 설문 · 인터뷰 · 간담회는 모두 영어로 진행합니다</p>
+    <p class="sub">현장 테스트 · 설문 · 인터뷰 · 간담회 모두 영어로 진행</p>
   </header>
   <div class="gw-en">
     <p>Peakpic brings <em>Korea's four-cut photo culture</em> to the world with one QR poster. No booth, no hardware: visitors scan the QR and take a custom-framed photo strip on <em>their own phones.</em></p>
     <p>In Korea, <em>411 festival visitors made 275 photo strips</em> in four days. We have 4,370 installs, our first revenue, and three patents filed.</p>
     <p>In the Bay Area, we want to learn three things: do Americans want this, what would they pay, and would stores run a QR photo zone?</p>
   </div>
+  <div class="gw-en-wall"><img src="assets/img/fr/gs-0.jpg" alt=""><img src="assets/img/fr/gs-3.jpg" alt=""><img src="assets/img/fr/gs-5.jpg" alt=""><img src="assets/img/fr/gs-6.jpg" alt=""><img src="assets/img/fr/gs-7.jpg" alt=""><img src="assets/img/fr/gs-1.jpg" alt=""></div>
   <div class="gw-en-side">
-    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-languages"/></svg></span><div><p>READY</p><h4>English build · US frames · English QR posters</h4><small>영문 빌드 · 미국 전용 프레임 · 영문 설문 준비 완료</small></div></div>
-    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-message-circle"/></svg></span><div><p>ASK</p><h4>Try it for 2 minutes, then a 3-minute survey</h4><small>2분 체험 → 3분 설문 · 10~15분 인터뷰</small></div></div>
-    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span><div><p>OFFER</p><h4>A free QR photo zone for your store or event</h4><small>매장 · 행사 전용 프레임과 QR을 무료로</small></div></div>
+    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-languages"/></svg></span><div><p>READY</p><h4>English build · US frames · English QR posters</h4><small>영문 빌드 · 미국 전용 프레임 · 영문 설문 준비 완료</small></div></div>
+    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-message-circle"/></svg></span><div><p>ASK</p><h4>Try it for 2 minutes, then a 3&#8209;minute survey</h4><small>2분 체험 → 3분 설문 · 10~15분 인터뷰</small></div></div>
+    <div class="b"><span class="gi dark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span><div><p>OFFER</p><h4>A free QR photo zone for your store or event</h4><small>매장 · 행사 전용 프레임과 QR을 무료로</small></div></div>
   </div>
-  <div class="gw-en-strip"><img src="assets/img/fr/gs-0.jpg" alt=""><img src="assets/img/fr/gs-3.jpg" alt=""><img src="assets/img/fr/gs-5.jpg" alt=""><img src="assets/img/fr/gs-6.jpg" alt=""><img src="assets/img/fr/gs-7.jpg" alt=""><img src="assets/img/fr/gs-1.jpg" alt=""></div>
 </section>
 
 <!-- 25 마무리 -->
-<section class="slide gw-close" data-id="closing" data-part="마무리" data-topic="마무리" data-section="Q&amp;A">
-  <img class="usa" src="assets/img/usa-map.svg" alt="">
+<section class="slide gw-close kr" data-id="closing" data-part="마무리" data-topic="마무리" data-section="Q&amp;A">
+  <img class="obong" src="assets/img/obong.svg" alt="">
   <div class="inner">
-    <img class="logo" src="assets/img/logo.webp" alt="PEAKPIC">
+    <img class="logo" src="assets/img/logo-clear.webp" alt="PEAKPIC">
     <h2>QR 한 장으로,<br><em>세계 어디서나 인생네컷</em></h2>
-    <p class="l">K-네컷을 해외로 퍼뜨리는 첫걸음, 샌프란시스코 · 실리콘밸리에서<br>수요 · 지불의향 · B2B 도입을 숫자로 확인하고 오겠습니다.</p>
-    <p class="who">비가시연구소 · <b>이상협 · 이주연</b> · peakpic.app</p>
+    <p class="l">수요 · 지불의향 · B2B 도입, 세 가지 답을 숫자로 가져오겠습니다</p>
+    <p class="who">비가시연구소 · <b>이상협 · 이주연</b> · peakpic.app</p>
   </div>
-  <div class="qr"><img src="assets/img/qr-gstar.svg" alt="G-STAR 2026 포토존 QR"><p>지금 <em>바로 찍어 보세요</em></p><small>실제 운영 중인 G-STAR 2026 포토존 · peakpic.app/go/2026gstar</small></div>
+  <img class="seal" src="assets/img/seal.svg" alt="케이네컷 낙관">
+  <div class="qr"><img src="assets/img/qr-gstar.svg" alt="G-STAR 2026 포토존 QR"><p>지금 <em>바로 찍어 보세요</em></p><small>실제 운영 중인 G-⁠STAR 2026 포토존<br>peakpic.app/go/2026gstar</small></div>
 </section>
 
 <div class="progress"><i id="bar"></i></div>
 </div>
 </div>
-<script src="assets/gowest.js?v=c91b0a1c"></script>
+<script src="assets/gowest.js?v=f23e9f1f"></script>
 <script src="assets/deck.js?v=f8c11bf1"></script>
 <script src="assets/ondevice-data.js?v=53ef8c4b"></script>
 <script src="assets/ondevice.js?v=01bc25a2"></script>

@@ -11,15 +11,16 @@ src = open(os.path.join(HERE, 'src.html'), encoding='utf-8').read()
 P1, P2, P3, P4, P5, P6 = '01 K-네컷, 세계로', '02 서비스', '03 국내 성과', '04 실행력', '05 탐방 계획', '06 세계로 확산'
 # 가져오는 쪽: 대주제 · 바꿀 문구
 BORROW = {
-    'appx-visitor-flow': (P2, []),
-    'booth-compare': (P2, []),
+    'appx-visitor-flow': (P2, [('</h2>\n  </header>', '</h2>\n    <p class="sub">앱 설치 · 회원가입 없이, 방문객 자기 폰으로 스캔부터 저장까지</p>\n  </header>')]),
+    'booth-compare': (P2, [('</h2>\n  </header>', '</h2>\n    <p class="sub">기계 · 공간 · 인화지 없이 포스터 한 장으로 여는 포토존</p>\n  </header>')]),
     'service': (P2, []),
     'b2c-validation': (P3, [('5개국 출시, <em>4,056명</em>이 설치했습니다', '미국 포함 5개국 출시, <em>4,370명</em>이 설치했습니다'),
                             ('2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 스토어 배포',
                              '2026년 9월 Android · iOS 출시 · 한국 · 필리핀 · 베트남 · 미국 · 일본 · 12. 7. 기준 4,370명(그래프는 11. 22.까지)')]),
     'field-yuja': (P3, []),
     'field-gstar-store': (P3, []),
-    'impact': (P6, []),
+    'impact': (P6, [('<article class="card pad">\n        <p class="tag">사용자</p>', '<article class="card pad">\n        <figure class="fxp"><img src="assets/photos/wave-2.webp" alt="박람회 방문객 체험" style="object-position:50% 42%"></figure>\n        <p class="tag">사용자</p>'),
+                    ('<article class="card pad">\n        <p class="tag">비즈니스</p>', '<article class="card pad">\n        <figure class="fxp"><img src="assets/photos/yuja-1.jpg" alt="고흥유자축제 QR 배너" style="object-position:50% 62%"></figure>\n        <p class="tag">비즈니스</p>')]),
 }
 
 # 아이콘: <i data-ic="이름" class="…"></i> → Lucide(ISC) 아이콘. tools/icons/<이름>.svg에 모아 두고, 없으면 LUCIDE 폴더에서 만든다
@@ -93,6 +94,7 @@ HEAD = '''<!doctype html>
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/app-icon/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/deck.css">
 <link rel="stylesheet" href="assets/gowest.css">
+<link rel="stylesheet" href="assets/korean.css">
 </head>
 <body>
 <div class="deck" id="deck">
@@ -110,6 +112,13 @@ TAIL = '''
 </body>
 </html>
 '''
+# 줄이 ' · '로 시작하거나 'K-/콘텐츠'처럼 끊기지 않게: 가운뎃점 앞은 붙임 공백, 하이픈 뒤는 단어 결합자
+def glue(html):
+    def f(m):
+        t = m.group(1).replace(' · ', '\u00a0· ')
+        return '>' + re.sub(r'(?<=[KGB가-힣])-(?=[A-Z가-힣])', '-\u2060', t) + '<'
+    return re.sub(r'>([^<>]+)<', f, html)
+out = glue(out)
 import hashlib
 def bust(html):
     # 스타일 · 스크립트 주소에 내용 해시를 붙여 브라우저 캐시 때문에 옛 화면이 보이지 않게

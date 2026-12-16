@@ -40,7 +40,7 @@
       ['오후', 'SFO 출발 → 1. 14.(목) 저녁 인천 도착', 'base']] }
   ];
 
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/ · /g, '\u00a0· '); }
 
   Array.prototype.forEach.call(document.querySelectorAll('[data-gw-map]'), function (root) {
     var tabs = root.querySelector('.gw-tabs');
@@ -73,17 +73,13 @@
     });
   });
 
-  // 일정표(8열)
+  // 일정표(4×2 카드): 짧은 문구
+  var SHORT = { 1: ["인천 출발 → SFO 도착 · 숙소 이동", "Union Square 동선 · 테스트 장소 답사", "영문 QR 포스터 · 미국 프레임 세팅"], 2: ["KIC 간담회: 미국 출시 · 법인 · CCPA", "KOTRA 상담 → SJSU 현장 검증", "LIFE4CUTS H Mart 관찰 · 인터뷰", "간담회 회의록 정리 · 토의"], 3: ["Stanford 학생 네컷 체험 · 설문", "Computer History Museum 조사", "Meta 기술 간담회(노수진 멘토)", "설문 · 간담회 1차 정리"], 4: ["Japantown 한국식 부스 관찰 · 인터뷰", "Union Square 관광객 체험 · 설문", "설문 정리 · 체험 동선 보완"], 5: ["관광객 네컷 체험 · 심층 인터뷰", "상점 · 카페 점주에 무료 파일럿 제안", "중간 정리 · 제품 개선 과제"], 6: ["Plug and Play 일대 현장 검증", "한인 창업가 · 초기 투자사 미팅", "Valley Fair · Santana Row 체험", "간담회 회의록 정리 · 토의"], 7: ["SkyDeck · Downtown Berkeley 검증", "UC Berkeley 학생 체험 · 설문", "수락 매장에 QR 포스터 설치", "최종 결과 공유 · 후속 계획"], 8: ["결과보고서 초안 · 증빙 정리", "SFO 출발 → 1. 14.(목) 인천 도착"] };
   Array.prototype.forEach.call(document.querySelectorAll('[data-gw-tt]'), function (tt) {
     tt.innerHTML = DAYS.map(function (x) {
-      return '<div class="day"><p>' + x.d + '일차 · ' + x.date + '</p><h4>' + esc(x.title) + '</h4>' + x.items.map(function (it) {
-        return '<div class="blk ' + it[2] + '"><b>' + it[0] + '</b>' + esc(it[1]) + '</div>';
-      }).join('') + '<p class="hrs">활동 ' + x.h + '시간</p></div>';
+      return '<article class="dcard"><header><b>' + x.d + '</b><div><p>' + x.date + '<em>활동 ' + x.h + '시간</em></p><h4>' + esc(x.d === 2 ? 'San Jose: KIC · KOTRA' : x.title) + '</h4></div></header><ol>' + x.items.map(function (it, k) {
+        return '<li class="' + it[2] + '"><i>' + it[0] + '</i><span>' + esc(SHORT[x.d][k]) + '</span></li>';
+      }).join('') + (x.d === 8 ? '<li class="tot"><b>48.5<small>시간</small></b><span>현지 활동 합계<br>기준 28시간 이상</span></li>' : '') + '</ol></article>';
     }).join('');
   });
-
-  // 표지 확대 렌즈: 9쪽 베이 지도를 복제
-  var lens = document.querySelector('.gw-cover .lens');
-  var bay = document.querySelector('.gw-mapwrap .bay-svg');
-  if (lens && bay) lens.appendChild(bay.cloneNode(true));
 })();
