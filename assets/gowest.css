@@ -579,3 +579,56 @@ figure.gw-shot figcaption { position: absolute; left: 14px; top: 14px; font-size
 .mailcard.shot figure { flex: 1 1 auto; min-height: 0; }
 .mailcard.shot figure img { max-width: 100%; height: auto; }
 .mailcard.shot { overflow: visible; }
+
+/* 20쪽: 사진을 깐 몰입형 카드 */
+.gw-why.v3 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 22px; top: 262px; }
+.gw-why.v3 .pc { position: relative; border-radius: 26px; overflow: hidden; background: #111; color: #fff; min-height: 0; box-shadow: 0 10px 28px rgba(0,0,0,.12); }
+.gw-why.v3 .pc > img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.gw-why.v3 .pc::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.88) 100%); pointer-events: none; z-index: 1; }
+.gw-why.v3 .pc .tx { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 0 34px 28px; align-items: end; }
+.gw-why.v3 .pc .tx .gi { width: 70px; height: 70px; }
+.gw-why.v3 .pc .k { font-size: 19px; font-weight: 800; color: #ffb08f; letter-spacing: .08em; }
+.gw-why.v3 .pc h3 { font-size: 36px; font-weight: 900; margin-top: 2px; letter-spacing: -.02em; }
+.gw-why.v3 .pc h3 em { font-style: normal; color: #ffb08f; }
+.gw-why.v3 .pc p.t { font-size: 21px; line-height: 1.45; color: rgba(255,255,255,.86); margin-top: 6px; }
+.gw-why.v3 .pc .ev { margin-top: 10px; display: flex; gap: 8px; }
+.gw-why.v3 .pc .ev .st { background: #fff; }
+/* 1: 세 현장 세로 띠 */
+.gw-why.v3 .bg3 { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+.gw-why.v3 .bg3 figure { margin: 0; position: relative; overflow: hidden; }
+.gw-why.v3 .bg3 img { width: 100%; height: 100%; object-fit: cover; }
+.gw-why.v3 .bg3 span { position: absolute; left: 12px; top: 12px; z-index: 2; font-size: 16px; font-weight: 800; background: rgba(255,255,255,.92); color: #111; padding: 5px 12px; border-radius: 999px; }
+/* 2: 폴라로이드 */
+.gw-why.v3 .pola { position: absolute; z-index: 2; width: 150px; background: #fff; padding: 9px 9px 0; border-radius: 6px; box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+.gw-why.v3 .pola::before { content: ""; position: absolute; left: 50%; top: -12px; width: 64px; height: 22px; margin-left: -32px; background: rgba(255,214,190,.85); transform: rotate(-4deg); }
+.gw-why.v3 .pola img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.gw-why.v3 .pola span { display: block; text-align: center; font-size: 15px; font-weight: 800; color: #333; padding: 7px 0 9px; }
+/* 3: 메일 목록 위에 회신 캡처 */
+.gw-why.v3 .pc.light > img.bg { opacity: .55; filter: blur(.5px); }
+.gw-why.v3 .pc.light { background: #e9edf2; }
+.gw-why.v3 .pc .mail { position: absolute; z-index: 2; right: 36px; top: 26px; width: 470px; margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 16px 34px rgba(0,0,0,.28); transform: rotate(-2deg); border: 3px solid var(--ok); }
+.gw-why.v3 .pc .mail img { width: 100%; display: block; }
+.gw-why.v3 .pc .mail b { position: absolute; left: 10px; bottom: 10px; font-size: 15px; background: var(--ok); color: #fff; padding: 4px 10px; border-radius: 999px; }
+/* 4: 역할 말풍선 */
+.gw-why.v3 .roles { position: absolute; z-index: 2; right: 30px; top: 28px; display: grid; gap: 10px; }
+.gw-why.v3 .roles span { background: rgba(255,255,255,.95); color: #333; font-size: 18px; font-weight: 700; padding: 10px 16px; border-radius: 14px; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.gw-why.v3 .roles b { color: var(--accent); margin-right: 10px; font-size: 20px; }
+.gw-why.v3 .pola { width: 126px; padding: 7px 7px 0; }
+.gw-why.v3 .pola span { font-size: 13px; padding: 5px 0 7px; }
+.gw-why.v3 .pc.p2 .tx { padding-right: 330px; }
+.gw-why.v3 .pc .mail { width: 380px; top: 18px; right: 28px; }
+.gw-why.v3 .pc .tag { position: absolute; z-index: 2; left: 20px; top: 20px; font-size: 16px; font-weight: 800; background: rgba(255,255,255,.92); color: #111; padding: 5px 12px; border-radius: 999px; }
+/* 5쪽: 사진 깐 카드 */
+.gw-easy.v2 .gw-box.ph { overflow: hidden; color: #fff; }
+.gw-easy.v2 .gw-box.ph > img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.gw-easy.v2 .gw-box.ph::after { content: ""; position: absolute; inset: 0; z-index: 0; }
+.gw-easy.v2 .gw-box.hero.ph::after { background: linear-gradient(160deg, rgba(244,81,30,.78), rgba(244,81,30,.95) 70%); }
+.gw-easy.v2 .gw-box.dk::after { background: linear-gradient(160deg, rgba(17,17,17,.55), rgba(17,17,17,.9) 70%); }
+.gw-easy.v2 .gw-box.ph > *:not(img) { position: relative; z-index: 1; }
+.gw-easy.v2 .gw-box.ph > .gi { position: absolute; }
+.gw-easy.v2 .gw-box.dk .n { color: #ffb08f; }
+.gw-easy.v2 .gw-box.dk h3 em { color: #ffb08f; }
+.gw-easy.v2 .gw-box.dk p.t, .gw-easy.v2 .gw-box.dk p.t strong { color: #fff; }
+.gw-easy.v2 .gw-box { display: flex; flex-direction: column; }
+.gw-easy.v2 .gw-box .inset { margin: 16px 0 0; flex: 1 1 auto; min-height: 0; border-radius: 14px; overflow: hidden; background: #fff; border: 6px solid #fff; box-shadow: 0 8px 20px rgba(0,0,0,.1); transform: rotate(-1deg); }
+.gw-easy.v2 .gw-box .inset img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
